@@ -5,7 +5,7 @@
 It’s goal is to help web professionals and small businesses create fast and flexible websites with the user in mind.
 For more info, be sure to checkout out the official website [http://tentaclecms.com](http://tentaclecms.com).
 
- * [[Report a bug]]
+ * [[Reporting a bug]]
  * [[Changelog]]
  * [[Roadmap]]
  * [[License]]
