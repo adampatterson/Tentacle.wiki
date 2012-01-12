@@ -4,15 +4,8 @@
 
 It’s goal is to help web professionals and small businesses create fast and flexible websites with the user in mind.
 
-Bug tracker
+Index
 -----------
-
-Have a bug? For now please create an issue here on [Github](https://github.com/adampatterson/Tentacle/issues)!
-
-Twitter
----------------
-
-Keep up to date on announcements by following TentacleCMS on Twitter, <a href="http://twitter.com/TentacleCms">@TentacleCms</a>.
 
  + [[Browser Compatibility]]
  + [[Changelog]]
@@ -20,6 +13,19 @@ Keep up to date on announcements by following TentacleCMS on Twitter, <a href="h
  + [[License]]
  
 For more info, be sure to checkout out the official website [http://tentaclecms.com](http://tentaclecms.com).
+
+Bug tracker
+-----------
+
+Have a bug? For now please create an issue here on [Github](https://github.com/adampatterson/Tentacle/issues)!
+
+
+
+Twitter
+---------------
+
+Keep up to date on announcements by following TentacleCMS on Twitter, <a href="http://twitter.com/TentacleCms">@TentacleCms</a>.
+
 
 Authors
 -------
