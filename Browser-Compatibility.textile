@@ -1,5 +1,3 @@
-Browser Support:
- 
 |_. OS |_. BROWSER |_. BROWSER VERSION |_. SUPPORTED  |
 | OS X | Mozilla Firefox | 6 | ✓ |
 | OS X | Mozilla Firefox | 5 | ✓ |
