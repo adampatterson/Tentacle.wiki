@@ -8,6 +8,7 @@ Index
 -----------
 
  + [[Browser Compatibility]]
+ + [[Report a bug]]
  + [[Changelog]]
  + [[Roadmap]]
  + [[License]]
