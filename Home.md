@@ -8,7 +8,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
  * [[Browser Compatibility]]
  * [[Server Requirements]]
  * [[Report a bug]]
- * [[Changelog]]
+  * [[Changelog]]
  * [[Roadmap]]
  * [[License]]
  * [[Knowledge Base]]
