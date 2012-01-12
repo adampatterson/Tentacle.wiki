@@ -21,7 +21,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
 Bug tracker
 -----------
 
-Have a bug? For now please create an issue here on [Github](https://github.com/adampatterson/Tentacle/issues)!
+Have a bug? For now please create an issue here on [Github](https://github.com/adampatterson/Tentacle/issues), and follow these [[Report a bug|rules]]
 
 
 
