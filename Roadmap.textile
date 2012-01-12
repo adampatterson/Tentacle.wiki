@@ -1,0 +1,4 @@
+For more up-to-date information on release dates for these versions, please refer to "the Issues Milestones":https://github.com/adampatterson/Tentacle/issues/milestones.
+ 
+|_. VERSION |_. DESCRIPTION |
+| 1.0.0 | First Release |
