@@ -1,7 +1,4 @@
-Welcome to the Tentacle wiki!
-
-TENTACLE CMS
-=================
+## Welcome to the Tentacle wiki!
 
 **Tentacle is an OpenSource Content Management System.**
 
