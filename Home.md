@@ -12,7 +12,6 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
  * [[Roadmap]]
  * [[License]]
  * [[Knowledge Base]]
- * [[Installation]]
- * [[Upgrading]]
- * [[Features]]
-  * dsfsd
+  * [[Installation]]
+  * [[Upgrading]]
+  * [[Features]]
