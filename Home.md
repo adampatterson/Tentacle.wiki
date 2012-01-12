@@ -11,9 +11,10 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
  + [[Changelog]]
  + [[Roadmap]]
  + [[License]]
- + [[Installation]]
- + [[Upgrading]]
- + [[Features]]
+ +[[Knowledge Base]]
+ + +[[Installation]]
+ + +[[Upgrading]]
+ + +[[Features]]
 
  
 
