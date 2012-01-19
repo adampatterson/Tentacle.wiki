@@ -1,0 +1,4 @@
+**Server Requirements:**
+* PHP 5.2
+* MySQL 4.1.2
+* Apache Mod URL
