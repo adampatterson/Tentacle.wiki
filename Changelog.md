@@ -1,9 +1,10 @@
-## v0.9.1
+## Beta
 
 ### Key bug fixes and changes
  + Subdirectory installation without configuration now supported
  + Can install on HTTP servers with ports other than 80
  + Consolidated configuration Deployment and Development modes.
+ + Updated CodeMirror to 2.2
 
 ### Updated docs
  * [[Reporting a bug]]
