@@ -1,8 +1,14 @@
-## People Involved
+## Authors
+-------
 
-+ Adam Patterson
+**Adam Patterson**
+
++ http://twitter.com/adampatterson
++ http://github.com/adampatterson
++ http://www.adampatterson.ca
 
 ## Hommage
+-------
 
 * jQuery
 * Dingo Framework
