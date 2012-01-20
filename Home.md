@@ -16,4 +16,5 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
   * [[Installation]]
   * [[Upgrading]]
   * [[Features]]
+ * [[Credits]]
  * [[License]]
