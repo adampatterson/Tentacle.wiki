@@ -4,7 +4,7 @@
  + Subdirectory installation without configuration now supported
  + Can install on HTTP servers with ports other than 80
  + Consolidated configuration Deployment and Development modes.
- + Updated CodeMirror to 2.2
+ + Updated CodeMirror to v2.2
 
 ### Updated docs
  * [[Reporting a bug]]
