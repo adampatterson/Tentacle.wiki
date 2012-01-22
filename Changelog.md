@@ -5,6 +5,8 @@
  + Can install on HTTP servers with ports other than 80
  + Consolidated configuration Deployment and Development modes.
  + Updated CodeMirror to v2.2
+ + Restyled CKE to match the Bootstrap UI
+  + Removed the webkit outline on CKE
 
 ### Updated docs
  * [[Reporting a bug]]
