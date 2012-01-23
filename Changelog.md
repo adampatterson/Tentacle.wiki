@@ -7,6 +7,7 @@
  + Updated CodeMirror to v2.2
  + Restyled CKE to match the Bootstrap UI
   + Removed the webkit outline on CKE
+ + Users can update their passwords
 
 ### Updated docs
  * [[Reporting a bug]]
