@@ -7,7 +7,8 @@
  + Updated CodeMirror to v2.2
  + Restyled CKE to match the Bootstrap UI
   + Removed the webkit outline on CKE
- + Users can update their passwords
+ + Users can update their password
+ + Snippets can be displayed in content using short codes.
 
 ### Updated docs
  * [[Reporting a bug]]
