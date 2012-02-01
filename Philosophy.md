@@ -30,4 +30,4 @@ In all cases a Beta, Release Candidate, and Release will be made available to th
 
 **BE OUR VOCAL MINORITY**
 
-Jacob Neilsen wrote an article about the "Participation Inequality" Basically 90% of the users on a site are kicking tires, 9% may from time to time contribute, but there is a golden 1% group of people who actively participate. This 1% has the power to guide the development of Tentacle.
+Jacob Neilsen wrote an article about the "[Participation Inequality](http://www.useit.com/alertbox/participation_inequality.html)" Basically 90% of the users on a site are kicking tires, 9% may from time to time contribute, but there is a golden 1% group of people who actively participate. This 1% has the power to guide the development of Tentacle.
