@@ -1,4 +1,4 @@
-**Other Libraries used:**
+External Libraries used:
 
 * jQuery
 * Dingo Framework
