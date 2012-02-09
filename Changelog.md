@@ -9,6 +9,9 @@
   + Removed the webkit outline on CKE
  + Users can update their password
  + Snippets can be displayed in content using short codes.
+ + Edit posts
+  + Update post type
+  + Update categories
 
 ### Updated docs
  * [[Reporting a bug]]
