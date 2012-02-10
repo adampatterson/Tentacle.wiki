@@ -12,6 +12,7 @@
  + Edit posts
   + Update post type
   + Update categories
+ + Install via curl get.tcms.me | sh
 
 ### Updated docs
  * [[Reporting a bug]]
