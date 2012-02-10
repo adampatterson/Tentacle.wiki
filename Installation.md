@@ -7,5 +7,5 @@
 
 ### or
 
- * curl get.tcms.me | sh
+`curl get.tcms.me | sh`
 
