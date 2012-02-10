@@ -7,6 +7,12 @@
 + http://github.com/adampatterson
 + http://www.adampatterson.ca
 
+**Brendan Taylor**
+
++ http://twitter.com/beect
++ https://github.com/bct
++ http://diffeq.com/bct
+
 ## Hommage
 -------
 
