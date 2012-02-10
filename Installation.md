@@ -7,5 +7,6 @@
 
 ### or
 
+open a terminal and run this command:
 `curl get.tcms.me | sh`
 
