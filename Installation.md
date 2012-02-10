@@ -5,7 +5,7 @@
  * Navigate to your application in a web browser.
  * Follow the setup!
 
-**or**
+### or
 
  * curl get.tcms.me | sh
 
