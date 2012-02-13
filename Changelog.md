@@ -13,15 +13,20 @@
   + Update post type
   + Update categories
  + Install via curl get.tcms.me | sh
+ + Schedule post date
 
 ### Updated docs
  * [[Reporting a bug]]
  * [[Changelog]]
  * [[Roadmap]]
  * [[Knowledge Base]]
+  * [[Philosophy]]
+  * [[Hommage]]
+  * [[Release Versioning]]
   * [[Browser Compatibility]]
   * [[Server Requirements]]
   * [[Installation]]
   * [[Upgrading]]
   * [[Features]]
+ * [[Credits]]
  * [[License]]
