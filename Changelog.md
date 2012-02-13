@@ -13,6 +13,7 @@
   + Update post type
   + Update categories
  + Install via curl get.tcms.me | sh
+ + Unlimited page depth
  + Schedule post date
 
 ### Updated docs
