@@ -18,5 +18,6 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
   * [[Upgrading]]
   * [[Features]]
   * [[Contributing to Tentacle CMS]]
+  * [[Coding Standards]]
  * [[Credits]]
  * [[License]]
