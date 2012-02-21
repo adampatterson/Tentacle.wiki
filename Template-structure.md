@@ -2,8 +2,8 @@
 * functions.php
 
 `    /*
-    Name: Default
-    URI: http://tcms.me/
+    Name: Default  
+    URI: http://tcms.me/  
     Description: This is the Tentacle default theme.
     Author: Tentacle
     Version: 1.0
