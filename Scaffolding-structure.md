@@ -1,4 +1,3 @@
-
 ## Options
 * display
   * Admin
@@ -39,19 +38,19 @@ $scaffold_data = array(
 		'name' => 'Password',
 		'input' => 'input',
 		'type' => 'password',
-        'notes' => 'This is another'
+ 		'notes' => 'This is another'
 		),
 	'country' => array(                
-        'name' => 'Countryn',
-        'input' => 'option',
-        'notes' => 'Option notes.',
-        'options' => array ('Canada', 'USA', 'Mexico', 'UK', 'Japan')
+		'name' => 'Countryn',
+		'input' => 'option',
+		'notes' => 'Option notes.',
+		'options' => array ('Canada', 'USA', 'Mexico', 'UK', 'Japan')
         ),
 	'message' => array(				
 		'name' => 'Message',
 		'input' => 'multiline',
 		'type' => 'text',
-        'notes' => 'Yes, more notes.'
+		'notes' => 'Yes, more notes.'
 		),
 	'button' => array(				
 		'button_name' => 'Button Name',
