@@ -1,3 +1,4 @@
+Data is passed to every template _( excluding the blog loop )_ in the following object:
 ```
 Data Object
 (
@@ -21,3 +22,6 @@ Data Object
     [template] => default
 )
 ```
+You can access the data like this `$data->title`
+
+The only acception to this is the content. Since content can contain Snippets and OEMBED data learn [[How content is parsed]].
