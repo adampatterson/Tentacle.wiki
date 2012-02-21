@@ -1,4 +1,4 @@
-Further instructions on the scaffold data can be found here: [[Scaffolding-structure]]
+Further instructions on the scaffold data can be found here: [[Scaffolding Structure]]
 
 Scaffolded data is saved independently from the regular post data, this is to help search-ability down the road.
 
