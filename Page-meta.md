@@ -4,7 +4,7 @@ _Categories and Tags are stored independently from page meta due to their relati
 
 At the moment Breadcrumb title, Meta Keywords, Meta Description are standard and can be called much the same way you would as scaffolded data.
 
-Using:
+**Using:**
 ```
 $page = load::model ( 'page' );
 $get_page_meta = $page->get_page_meta( $data->id ); ?>
