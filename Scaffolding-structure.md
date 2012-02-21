@@ -1,3 +1,7 @@
+Scaffolding is a way of configuring the admin page, Each template file can have a **$scaffold_data** array.
+
+The data from these extra inputs is saved to the data base under the **posts_meta**.
+
 ## Options
 * display
   * Admin
