@@ -1,5 +1,10 @@
 * 404.php
 * functions.php
+* style.css
+* screenshot.png
+ * /bundles
+  * default.php
+
 
 ```
 /*
@@ -57,10 +62,3 @@ License: GNU General Public License
 License URI: license.txt
 */
 ```
-
-* style.css
-
-* screenshot.png
-
- * /bundles
-  * default.php
