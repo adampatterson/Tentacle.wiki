@@ -20,7 +20,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
   * [[Upgrading]]
   * [[Features]]
   * [[Template Structure]]
-  * [[Templare Loop]]
+  * [[Template Loop]]
   * [[Scaffolding Structure]]
  * [[Credits]]
  * [[License]]
