@@ -5,6 +5,7 @@
  * default.php
 
 
+
 ```
 /*
 Name: Default  
@@ -23,6 +24,7 @@ License URI: license.txt
 * part-header.php
 * part-sidebar.php
 
+
 ```
 /*
 Name: Page
@@ -33,6 +35,7 @@ Name: Page
 * template-contact.php
 * template-page.php
 * template-profile.php
+
 
 ```
 /*
@@ -48,6 +51,7 @@ Type: Post
 * type-post.php
 * type-quote.php
 * type-video.php
+
 
 ```
 /*
