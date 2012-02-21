@@ -62,5 +62,5 @@ License URI: license.txt
 
 * screenshot.png
 
-/bundles
- default.php
+ * /bundles
+  * default.php
