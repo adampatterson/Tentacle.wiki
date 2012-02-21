@@ -49,5 +49,4 @@ $scaffold_data = array(
 	);
 ```
 
-To display the data simply call the object node like so. `<?= $get_page_meta->name ?>`
-
+To display the data simply call the object node like so. `<?= $get_page_meta->name ?>` will output *Adam Patterson*.
