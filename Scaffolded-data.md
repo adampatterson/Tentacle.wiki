@@ -6,8 +6,6 @@ $get_page_meta = $page->get_page_meta( $data->id ); ?>
 ```
 $scaffold_data = array(
 	'display' => 'admin',
-	'paged' => 'paged',
-	'posts_per_page' => 2,
 	'name' => array(				
 		'name' => 'Name',
 		#'label_name' => 'first_name', // Humanixe the name
