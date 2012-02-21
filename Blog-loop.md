@@ -1,5 +1,7 @@
+Because blog posts are generally in chronological order as well as paginated we need to loop the blog posts in order to display them in your template.
+
 ```
-<? foreach ($data as $post): $user_meta = $user->get_meta ( $post->author ); ?>
+<? foreach ($data as $post): ?>
 	<div class="blog-article">
 		<h2 class="title"><a href="<?= BASE_URL.$post->uri ?>"><?= $post->title?></a></h2>
 		<small>Posted in: 
@@ -8,7 +10,10 @@
 			<? endforeach; ?>
 		</small>
 		<?= render_content( $post->content );?>
-		<small>Created by: <?= $user_meta->first_name;?> <?= $user_meta->last_name;?></small>
 	</div>
 <? endforeach;?>
 ```
+
+Each individual post is rendered by default using the `type-post.php` template. You can add more than one post type.
+
+See [[Template Structure]] for more information on post types.
