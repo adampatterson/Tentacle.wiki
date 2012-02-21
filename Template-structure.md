@@ -19,18 +19,22 @@ License URI: license.txt
 * part-header.php
 * part-sidebar.php
 
-```/*
+```
+/*
 Name: Page
-*/```
+*/
+```
 
 * template-blog.php
 * template-contact.php
 * template-page.php
 * template-profile.php
 
-```/*
+```
+/*
 Type: Post
-*/```
+*/
+```
 
 * type-gallery.php
 * type-link.php
@@ -41,7 +45,8 @@ Type: Post
 * type-quote.php
 * type-video.php
 
-```/*
+```
+/*
 Name: Default Tentacle Theme
 URI: http://tcms.me/
 Description: This is the Tentacle default theme.
@@ -50,7 +55,8 @@ Version: 1.0
 Require: 1.0
 License: GNU General Public License
 License URI: license.txt
-*/```
+*/
+```
 * style.css
 
 * screenshot.png
