@@ -8,7 +8,8 @@
  + Restyled CKE to match the Bootstrap UI
   + Removed the webkit outline on CKE
  + Users can update their password
- + Snippets can be displayed in content using short codes.
+ + Snippets can be displayed in content using short codes. `[snippet slug=slug_name]` ( not hooked up to the front end )
+ + Snippets can be displayed using `get_snippet( 'slug_name' );`
  + Edit posts
   + Update post type
   + Update categories
