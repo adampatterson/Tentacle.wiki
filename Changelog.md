@@ -22,12 +22,11 @@
  + Tag content
 
 ## Updated docs
-* [[Reporting a bug]]
+ * [[Reporting a bug]]
  * [[Changelog]]
  * [[Roadmap]]
+ * [[Philosophy]]
  * [[Knowledge Base]]
-  * [[Philosophy]]
-  * [[Hommage]]
   * [[Release Versioning]]
   * [[Browser Compatibility]]
   * [[Server Requirements]]
@@ -42,6 +41,8 @@
      * [[Page Meta]]
      * [[Scaffolded Data]]
      * [[Blog Loop]]
+     * [[How content is parsed]]
   * [[Navigation]]
  * [[Credits]]
+ * [[Hommage]]
  * [[License]]
