@@ -22,6 +22,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
   * [[Scaffolding Structure]]
   * [[Template Structure]]
      * [[Standard Data]]
+     * [[Page Meta]]
      * [[Scaffolded Data]]
      * [[Blog Loop]]
  * [[Credits]]
