@@ -2,8 +2,8 @@
 * functions.php
 * style.css
 * screenshot.png
- * /bundles
-  * default.php
+* /bundles
+ * default.php
 
 
 ```
