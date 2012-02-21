@@ -25,6 +25,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
      * [[Page Meta]]
      * [[Scaffolded Data]]
      * [[Blog Loop]]
+     * [[How content is parsed]]
   * [[Navigation]]
  * [[Credits]]
  * [[License]]
