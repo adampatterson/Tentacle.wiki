@@ -7,7 +7,7 @@
 				 <a href="#<?=$relation->slug ?>"><?= $relation->name ?></a>
 			<? endforeach; ?>
 		</small>
-		<?= stripcslashes( $post->content );?>
+		<?= render_content( $post->content );?>
 		<small>Created by: <?= $user_meta->first_name;?> <?= $user_meta->last_name;?></small>
 	</div>
 <? endforeach;?>
