@@ -17,7 +17,7 @@
  + Schedule post date
 
 ### Updated docs
- * [[Reporting a bug]]
+* [[Reporting a bug]]
  * [[Changelog]]
  * [[Roadmap]]
  * [[Knowledge Base]]
@@ -26,8 +26,17 @@
   * [[Release Versioning]]
   * [[Browser Compatibility]]
   * [[Server Requirements]]
+  * [[Contributing to Tentacle CMS]]
+  * [[Coding Standards]]
   * [[Installation]]
   * [[Upgrading]]
   * [[Features]]
+  * [[Scaffolding Structure]]
+  * [[Template Structure]]
+     * [[Standard Data]]
+     * [[Page Meta]]
+     * [[Scaffolded Data]]
+     * [[Blog Loop]]
+  * [[Navigation]]
  * [[Credits]]
  * [[License]]
