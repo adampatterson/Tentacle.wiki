@@ -15,8 +15,9 @@
  + Install via curl get.tcms.me | sh
  + Unlimited page depth
  + Schedule post date
+ + body_class()
 
-### Updated docs
+## Updated docs
 * [[Reporting a bug]]
  * [[Changelog]]
  * [[Roadmap]]
