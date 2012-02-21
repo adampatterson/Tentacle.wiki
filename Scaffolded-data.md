@@ -27,21 +27,18 @@ $scaffold_data = array(
 	'display' => 'admin',
 	'name' => array(				
 		'name' => 'Name',
-		#'label_name' => 'first_name', // Humanixe the name
 		'input' => 'input',
 		'type' => 'text',
 		'notes' => 'This is a note'
 		),
 	'country' => array(
 		'name' => 'Country',
-		#'label_name' => 'first_name', // Humanixe the name
 		'input' => 'input',
 		'type' => 'text',
 		'notes' => 'This is a note'
 		),
 	'twitter' => array(
 		'name' => 'Twitter',
-		#'label_name' => 'first_name', // Humanixe the name
 		'input' => 'input',
 		'type' => 'text',
 		'notes' => 'This is a note'
