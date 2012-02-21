@@ -1,19 +1,19 @@
-### Required files
+## Required files
 * index.php
 * template-blog.php
 * type-post.php
 * style.css
 
-### 404.php
+## 404.php
 This is the standard 404 error page, No data is passed to this page by default.
 
-### functions.php
+## functions.php
 Any custom functions are located in this file, The file is only loaded on the frontend of the site.
 
-### screenshot.png
+## screenshot.png
 A thumbnail of the theme, used in the admin settings.
 
-### bundles
+## bundles
 If you want to take advantage of simple asset management it is possible to load asset files through the `load_part()` function.
 
 **eg.**
@@ -25,7 +25,7 @@ At a minimum the default.php file should be included with every theme.
 The part must include the following code in order to render the assets `assets::render( $assets );`
 
 
-### style.css
+## style.css
 Place the following comment block at the top of your **style.css** file, in order to display information in the admin settings appearance page:
 
 ```
@@ -42,7 +42,7 @@ License URI: license.txt
 ```
 
 
-### Parts
+## Parts
 To load a part you can call `load_part( 'name' );` from any file, including other parts. Parts can accept an array of data `array('title'=>'My Home Page', 'assets'=>'default')`
 
 This will make `$title` and `$assets` available in your part.
@@ -55,7 +55,7 @@ Some common parts would include **header, footer, and sidebar**
 * part-footer.php
 * part-sidebar.php
 
-### Template
+## Template
 The following comment block will set Template meta data.
 
 ```
@@ -72,7 +72,7 @@ License URI: license.txt
 
 **Name:** is required in order to have the Template file show up under **Page Templates**, The name of the template files does not matter but to keep things tidy it is recommended to name your files template-#####.php
 
-### Types
+## Types
 Unlike Templates Types need to be named **type-#####.php**, this is to prevent name conflicts and also helps to keep your files tidy.
 
 The following comment block will set the post type name in the admin section
