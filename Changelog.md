@@ -18,6 +18,9 @@
  + Schedule post date
  + body_class()
 
+### Todo's
+ + Tag content
+
 ## Updated docs
 * [[Reporting a bug]]
  * [[Changelog]]
