@@ -1,0 +1,23 @@
+```
+Data Object
+(
+    [id] => 6
+    [parent] => 0
+    [menu_order] => 1
+    [author] => 1
+    [date] => 1322853969
+    [modified] => 1328247576
+    [title] => Home
+    [content] => Content
+    [excerpt] => 
+    [comment_status] => open
+    [ping_status] => open
+    [password] => 
+    [slug] => home
+    [type] => page
+    [uri] => home/
+    [visible] => public
+    [status] => published
+    [template] => default
+)
+```
