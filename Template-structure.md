@@ -1,3 +1,9 @@
+### Required files
+* index.php
+* template-blog.php
+* type-post.php
+* style.css
+
 ### 404.php
 This is the standard 404 error page, No data is passed to this page by default.
 
@@ -19,6 +25,9 @@ At a minimum the default.php file should be included with every theme.
 The part must include the following code in order to render the assets `assets::render( $assets );`
 
 
+### style.css
+Place the following comment block at the top of your **style.css** file, in order to display information in the admin settings appearance page:
+
 ```
 /*
 Name: Default Tentacle Theme
@@ -32,33 +41,41 @@ License URI: license.txt
 */
 ```
 
-* style.css
 
+### Parts
+To load a part you can call `load_part( 'name' );` from any file, including other parts. Parts can accept an array of data `array('title'=>'My Home Page', 'assets'=>'default')`
 
-```
-/*
-Name: Default
-*/
-```
+This will make `$title` and `$assets` available in your part.
 
-* index.php
+Objects and Arrays can also be passed to parts `array('array_data'=>$array)`
 
-* part-footer.php
+Some common parts would include **header, footer, and sidebar** 
+
 * part-header.php
+* part-footer.php
 * part-sidebar.php
 
+### Template
+The following comment block will set Template meta data.
 
 ```
 /*
-Name: Page
+Name: Contact
+URI: http://tcms.me/
+Description: This is the Tentacle default theme.
+Author: Tentacle
+Version: 1.0
+License: GNU General Public License
+License URI: license.txt
 */
 ```
 
-* template-blog.php
-* template-contact.php
-* template-page.php
-* template-profile.php
+**Name:** is required in order to have the Template file show up under **Page Templates**, The name of the template files does not matter but to keep things tidy it is recommended to name your files template-#####.php
 
+### Types
+Unlike Templates Types need to be named **type-#####.php**, this is to prevent name conflicts and also helps to keep your files tidy.
+
+The following comment block will set the post type name in the admin section
 
 ```
 /*
@@ -66,11 +83,4 @@ Type: Post
 */
 ```
 
-* type-gallery.php
-* type-link.php
-* type-music.php
-* type-note.php
-* type-photo.php
-* type-post.php
-* type-quote.php
-* type-video.php
+Post types are used to display different post formats, You might want to display an image differently than you would a text based post.
