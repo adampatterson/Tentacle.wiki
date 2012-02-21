@@ -1,7 +1,6 @@
 
-
-404.php
-functions.php
+* 404.php
+* functions.php
 
 `/*
 Name: Default
@@ -12,6 +11,7 @@ Version: 1.0
 License: GNU General Public License
 License URI: license.txt
 */`
+
 * index.php
 
 * part-footer.php
@@ -21,10 +21,15 @@ License URI: license.txt
 `/*
 Name: Page
 */`
+
 * template-blog.php
 * template-contact.php
 * template-page.php
 * template-profile.php
+
+`/*
+Type: Post
+*/`
 
 * type-gallery.php
 * type-link.php
