@@ -5,7 +5,7 @@ Because blog posts are generally in chronological order as well as paginated we 
 	<div class="blog-article">
 		<h2 class="title"><a href="<?= BASE_URL.$post->uri ?>"><?= $post->title?></a></h2>
 		<small>Posted in: 
-			<? foreach( $relations = $category->get_relations( $post->id ) as $relation ): ?>
+			<? foreach( $category->get_relations( $post->id ) as $relation ): ?>
 				 <a href="#<?=$relation->slug ?>"><?= $relation->name ?></a>
 			<? endforeach; ?>
 		</small>
