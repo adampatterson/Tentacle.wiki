@@ -1,3 +1,5 @@
+There are no template engines like "Smarty", or "Twig".  Template engines an extra layer of complexity and limit your ability.
+
 ## Required files
 * index.php
 * template-blog.php
