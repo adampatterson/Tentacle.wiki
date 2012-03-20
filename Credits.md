@@ -1,5 +1,8 @@
 ### Authors
 
+***
+
+
 **Adam Patterson**
 
 + http://twitter.com/adampatterson
@@ -13,7 +16,7 @@
 + http://diffeq.com/bct
 
 ### Hommage
-
+***
 * jQuery
 * Dingo Framework
 * Bootstrap, from Twitter
