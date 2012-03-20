@@ -1,4 +1,4 @@
-## Authors
+### Authors
 
 **Adam Patterson**
 
@@ -12,7 +12,7 @@
 + https://github.com/bct
 + http://diffeq.com/bct
 
-## Hommage
+### Hommage
 
 * jQuery
 * Dingo Framework
