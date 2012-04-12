@@ -16,11 +16,22 @@ Tentacle uses lowercase under_score naming convention
 
 h3. White Space
 
+*Tab Size: 4*
+
 |_. Type |_. Example |
 | Function | function my_function( $a=1, $b=2 ) |
 | Class | $this->my_function( $a=1, $b=2 ) |
 
-h3. Brackets 3
+Functions under a class are tabbed over, function logic is respectively tabbed in.
+<pre><code>
+class foo_{type} {
+
+	public function bar( ) 
+	{
+		...
+</code></pre>
+
+h3. Brackets
 
 *Curly Brackets*
 Curly Brackets should are placed on their own line, indented to the same level as the control statement.
