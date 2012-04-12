@@ -14,6 +14,21 @@ Tentacle uses lowercase under_score naming convention
 
 * Controllers and Models have a strict naming convention.
 
+h3. When to comment your code.
+
+Comments are an important part of coding, it helps other developers gain the bigger picture. That said if you have a self explanatory method and use obvious parameters comments may be not be necessary.
+
+<pre><code>
+// Correct
+function delete( $user_id ) 
+
+// Incorrect
+/*
+ *Deletes a user of $user_id
+*/
+function delete( $user_id ) 
+</code></pre>
+
 h3. White Space
 
 *Tab Size: 4*
