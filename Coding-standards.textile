@@ -1,0 +1,158 @@
+As more developers contribute to Tentacle CMS it is important to maintain a consistant coding style, This will help make the code more readable and allows for easier code sharing and contributing.
+
+h3. Naming, Inclusion and File Location 3
+
+As a basic rule the MVC routs will look something like this `domain.com/controller/method/parameter/` unless set specifically in the route.php file.
+
+Tentacle uses lowercase under_score naming convention
+
+|_. Type |_. Class Name |_. File Path |
+| * Controller | {name}_controller | application/controller/{name}.php |
+| * Model | {name}_model | application/model/{name}.php |
+| Helper | {name} | application/helper/{name}.php |
+| View | {name} | application/view/{name} |
+
+* Controllers and Models have a strict naming convention.
+
+h3. White Space 3
+
+|_. Type |_. Example |
+| Function | function my_function( $a=1, $b=2 ) |
+| Class | $this->my_function( $a=1, $b=2 ) |
+
+h3. Brackets 3
+
+*Curly Brackets*
+Curly Brackets should are placed on their own line, indented to the same level as the control statement.
+
+<pre><code>
+// Correct
+if ( $a === $b )
+{
+    ...
+}
+else
+{
+    ...
+}
+ 
+// Incorrect
+if ( $a === $b ) {
+    ...
+} else {
+    ...
+}
+</code></pre>
+
+*Class Brackets*
+The only exception to the curly bracket rule is, the opening bracket of a class goes on the same line.
+
+<pre><code>
+// Correct
+class Foo {
+ 
+// Incorrect
+class Foo
+{
+</code></pre>
+
+*Empty Brackets*
+Don't put any characters inside empty brackets.
+
+<pre><code>
+// Correct
+class Foo {}
+ 
+// Incorrect
+class Foo { }
+</code></pre>
+
+*Array Brackets*
+Arrays may be single line or multi-line.
+
+<pre><code>
+array( 'a' => 'b', 'c' => 'd' )
+ 
+array(
+    'a' => 'b', 
+    'c' => 'd',
+)
+</code></pre>
+
+Opening Parenthesis
+The opening array parenthesis goes on the same line.
+
+<pre><code>
+// Correct
+array(
+    ...
+)
+ 
+// Incorrect:
+array
+(
+    ...
+)
+</code></pre>
+
+h3. Closing parenthesis 3
+
+*Single Dimension*
+
+The closing parenthesis of a multi-line single dimension array is placed on its own line, indented to the same level as the assignment or statement.
+
+<pre><code>
+// Correct
+$array = array(
+    ...
+)
+ 
+// Incorrect
+$array = array(
+    ...
+    )
+</code></pre>
+
+*Multidimensional*
+The nested array is indented one tab to the right, following the single dimension rules.
+
+<pre><code>
+// Correct
+array(
+    'arr' => array(
+        ...
+    ),
+    'arr' => array(
+        ...
+    ),
+)
+ 
+array(
+    'arr' => array(...),
+    'arr' => array(...),
+)
+</code></pre>
+
+*Arrays as Function Arguments*
+<pre><code>
+// Correct
+do( array(
+    ...
+))
+ 
+// Incorrect
+do( array(
+    ...
+    ))
+</code></pre>
+
+As noted at the start of the array bracket section, single line syntax is also valid.
+
+<pre><code>
+// Correct
+do( array( ... ) )
+ 
+// Alternative for wrapping long lines
+do( $bar, 'this is a very long line',
+    array( ... ) );
+</code></pre>
