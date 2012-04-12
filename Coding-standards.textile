@@ -1,6 +1,6 @@
 As more developers contribute to Tentacle CMS it is important to maintain a consistant coding style, This will help make the code more readable and allows for easier code sharing and contributing.
 
-h3. Naming, Inclusion and File Location 3
+h3. Naming, Inclusion and File Location
 
 As a basic rule the MVC routs will look something like this `domain.com/controller/method/parameter/` unless set specifically in the route.php file.
 
@@ -14,7 +14,7 @@ Tentacle uses lowercase under_score naming convention
 
 * Controllers and Models have a strict naming convention.
 
-h3. White Space 3
+h3. White Space
 
 |_. Type |_. Example |
 | Function | function my_function( $a=1, $b=2 ) |
