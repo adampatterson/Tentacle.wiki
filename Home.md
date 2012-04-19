@@ -9,6 +9,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
  * [[Changelog]]
  * [[Roadmap]]
  * [[Philosophy]]
+ * [[Personas]]
  * [[Knowledge Base]]
   * [[Release Versioning]]
   * [[Browser Compatibility]]
