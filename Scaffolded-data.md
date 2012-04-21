@@ -6,7 +6,7 @@ To load this data from a template use the following:
 
 ```
 $page = load::model ( 'page' );
-$get_page_meta = $page->get_page_meta( $data->id ); ?>
+$get_page_meta = $page->get_page_meta( $data->id );
 ```
 
 An Object like this: 
