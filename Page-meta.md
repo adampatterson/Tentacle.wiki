@@ -6,11 +6,11 @@ At the moment Breadcrumb title, Meta Keywords, Meta Description are standard and
 
 **Using:**
 ```
-$page = load::model ( 'page' );
-$get_page_meta = $page->get_page_meta( $data->id ); ?>
+$post = load::model ( 'page' );
+$page_meta = $post->post_meta( $post->id ); ?>
 ```
 
-The out put of **$get_page_meta** would be:
+The out put of **$post_meta** would be:
 
 ```
 Meta Object
@@ -22,5 +22,5 @@ Meta Object
 ```
 
 To access the data you can use:
-`<?= $get_page_meta->bread_crumb ?>`
+`<?= $post_meta->bread_crumb ?>`
 
