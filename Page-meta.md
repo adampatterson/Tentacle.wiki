@@ -7,7 +7,7 @@ At the moment Breadcrumb title, Meta Keywords, Meta Description are standard and
 **Using:**
 ```
 $post = load::model ( 'page' );
-$page_meta = $post->get_page_meta( $post->id ); ?>
+$page_meta = $post->get_page_meta( $post->id );
 ```
 
 The out put of **$post_meta** would be:
