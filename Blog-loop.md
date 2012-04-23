@@ -1,7 +1,9 @@
-Because blog posts are generally in chronological order as well as paginated we need to loop the blog posts in order to display them in your template.
+Because blog posts are generally in chronological order as well as paginated we need to loop the blog posts in order to display them.
+
+This code can be found in `template-blog.php`
 
 ```
-<? foreach ($data as $post): ?>
+<? foreach ($posts as $post): ?>
 	<div class="blog-article">
 		<h2 class="title"><a href="<?= BASE_URL.$post->uri ?>"><?= $post->title?></a></h2>
 		<small>Posted in: 
