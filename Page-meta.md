@@ -1,4 +1,4 @@
-Page meta is save with every entry, this includes [[Scaffolded Data]].
+Page meta is save with every entry, this includes the [[Scaffolded Data]].
 
 _Categories and Tags are stored independently from page meta due to their relations to content._
 
@@ -7,7 +7,7 @@ At the moment Breadcrumb title, Meta Keywords, Meta Description are standard and
 **Using:**
 ```
 $post = load::model ( 'page' );
-$page_meta = $post->post_meta( $post->id ); ?>
+$page_meta = $post->get_page_meta( $post->id ); ?>
 ```
 
 The out put of **$post_meta** would be:
