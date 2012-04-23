@@ -5,8 +5,8 @@ Scaffolded data is saved independently from the regular post data, this is to he
 To load this data from a template use the following:
 
 ```
-$page = load::model ( 'page' );
-$get_page_meta = $page->get_page_meta( $data->id );
+$post = load::model ( 'page' );
+$page_meta = $post->get_page_meta( $post->id ); ?>
 ```
 
 An Object like this: 
@@ -46,4 +46,4 @@ $scaffold_data = array(
 	);
 ```
 
-To display the data simply call the object node like so. `<?= $get_page_meta->name ?>` will output **Adam Patterson**.
+To display the data simply call the object node like so. `<?= $page_meta->name ?>` will output **Adam Patterson**.
