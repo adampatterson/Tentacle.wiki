@@ -59,7 +59,7 @@ Some common parts would include **header, footer, and sidebar**
 * part-footer.php
 * part-sidebar.php
 
-To help keep your theme organized you can keep your partials in a folder `load_part( 'partials/name' );`.
+To help keep your theme organized you can keep your partials in a folder like this `load_part( 'partials/name' );`.
 
 ## Template
 The following comment block will set Template meta data.
