@@ -1,4 +1,6 @@
-There are no template engines like "Smarty", or "Twig".  Template engines an extra layer of complexity and limit your ability.
+There are no template engines like "Smarty", or "Twig".  
+
+Template engines an extra layer of complexity and limit your ability to use native languages.
 
 ## Required files
 * index.php
