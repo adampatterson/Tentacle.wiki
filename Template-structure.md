@@ -45,7 +45,7 @@ License URI: license.txt
 
 
 ## Parts
-To load a part you can call `load_part( 'name' );` from any file, including other parts. Parts can accept an array of data `array('title'=>'My Home Page', 'assets'=>'default')`
+To load a part you can call `load_part( 'name' );` from any file, including other parts. Parts can accept an array of data `load_part( 'name', array('title'=>'My Home Page', 'assets'=>'default'))`
 
 This will make `$title` and `$assets` available in your part.
 
@@ -56,6 +56,8 @@ Some common parts would include **header, footer, and sidebar**
 * part-header.php
 * part-footer.php
 * part-sidebar.php
+
+To help keep your theme organized you can keep your partials in a folder `load_part( 'partials/name' );`.
 
 ## Template
 The following comment block will set Template meta data.
