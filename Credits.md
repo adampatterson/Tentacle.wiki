@@ -17,6 +17,7 @@
 
 ### Hommage
 ***
+* Chyrp CMS
 * jQuery
 * Dingo Framework
 * Bootstrap, from Twitter
