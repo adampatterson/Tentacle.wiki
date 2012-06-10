@@ -1,12 +1,14 @@
 ## Beta
 
 ### Key bug fixes and changes
+ + Module system added
+  + functionality needs to be documented and embedded in the CMS on the admin side as well as making certain triggers/hooks available to the front end.
  + Subdirectory installation without configuration now supported
  + Can install on HTTP servers with ports other than 80
  + Consolidated configuration Deployment and Development modes.
  + Updated CodeMirror to v2.2
- + Restyled CKE to match the Bootstrap UI
-  + Removed the webkit outline on CKE
+ + Replaced CKE with TinyMCE in favor of their external API
+  + media manager in progress
  + Users can update their password
  + Snippets can be displayed in content using short codes. `[snippet slug=slug_name]` ( not hooked up to the front end )
  + Snippets can be displayed using `get_snippet( 'slug_name' );`
@@ -15,8 +17,10 @@
   + Update categories
  + Install via curl get.tcms.me | sh
  + Unlimited page depth
+  + Updated navigation tree to include the current page status
  + Schedule post date
  + body_class()
+  + Improved
  + Tag content
 
 ## Updated docs
