@@ -1,5 +1,6 @@
 **This list is a work in progress.**
 
+### Admin
 * admin_header
 * admin_footer
 * admin_help
@@ -9,31 +10,31 @@
 * admin_dashboard
 * admin_editor
 
-
+### Media
 * image_upload
 * image_process
 
-
+### Login/Out
 * login
 * logout
 * lost_password
 * reset_password
 * register_user
 
-
+### Theme
 * theme_header
 * theme_footer
 * theme_options
 * theme_activation
-
-
-* plugin_activation
-* plugin_deactivate
-
-
 * body_class
 
+### Plugin
+* plugin_activation
+* plugin_deactivate
+* plugin_install
+* plugin_uninstall
 
+### Content
 * content_get
 * content_edit
 * content_delete
@@ -42,23 +43,23 @@
 * content_copy
 * content_revision
 
-
+### Notes
 * notes_add
 * notes_edit
 * notes_delete
 
-
+### Snippets
 * snippet_get
 * snippet_edit
 * snippet_delete
 * snippet_save
 
-
+### Category
 * category_get
 * category_edit
 * category_delete
 * category_save
 
-
+### Feed
 * feed_before
 * feed_after
