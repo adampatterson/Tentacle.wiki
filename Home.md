@@ -19,6 +19,8 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
   * [[Installation]]
   * [[Upgrading]]
   * [[Features]]
+  * [[Modules]]
+     * [[Trigger]]
   * [[Scaffolding Structure]]
   * [[Template Structure]]
      * [[Standard Data]]
