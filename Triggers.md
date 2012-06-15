@@ -48,6 +48,9 @@
 * notes_edit
 * notes_delete
 
+### Shortcode
+* shortcode
+
 ### Snippets
 * snippet_get
 * snippet_edit
