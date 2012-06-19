@@ -10,6 +10,10 @@
 * admin_dashboard
 * admin_editor
 
+### Core
+ * cron_before
+ * cron_end
+
 ### Media
 * image_upload
 * image_process
