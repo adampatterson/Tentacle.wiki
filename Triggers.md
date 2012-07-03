@@ -10,6 +10,10 @@
 * admin_dashboard
 * admin_editor
 
+### Email
+* email_header
+* email_footer
+
 ### Core
  * cron_before
  * cron_end
