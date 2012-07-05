@@ -24,10 +24,18 @@
  + Tag content
 
 ## Updated docs
+## Welcome to the Tentacle wiki!
+
+**Tentacle is an OpenSource Content Management System.**
+
+Its goal is to help web professionals and small businesses create fast and flexible websites with the user in mind.
+For more info, be sure to checkout out the official website [http://tentaclecms.com](http://tentaclecms.com).
+
  * [[Reporting a bug]]
  * [[Changelog]]
  * [[Roadmap]]
  * [[Philosophy]]
+ * [[Personas]]
  * [[Knowledge Base]]
   * [[Release Versioning]]
   * [[Browser Compatibility]]
@@ -37,6 +45,9 @@
   * [[Installation]]
   * [[Upgrading]]
   * [[Features]]
+  * [[Modules]]
+     * [[Planned Core Modules]]
+     * [[Triggers]]
   * [[Scaffolding Structure]]
   * [[Template Structure]]
      * [[Standard Data]]
