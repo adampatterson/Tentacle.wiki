@@ -20,6 +20,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
   * [[Upgrading]]
   * [[Features]]
   * [[Modules]]
+     * [[Planned Core Modules]]
      * [[Triggers]]
   * [[Scaffolding Structure]]
   * [[Template Structure]]
