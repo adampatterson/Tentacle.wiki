@@ -24,9 +24,8 @@ class git_model {
 ```
 
 **You can call your modle like this**
-$git = theme::model('git');
-
-$download = $git->download();
+`$git = theme::model('git');
+$download = $git->download();`
 
 ## Helper
 
