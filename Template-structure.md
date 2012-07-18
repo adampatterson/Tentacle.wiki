@@ -18,11 +18,11 @@ Any custom functions are located in this file, The file is only loaded on the fr
 A thumbnail of the theme, used in the admin settings.
 
 ## bundles
-If you want to take advantage of simple asset management it is possible to load asset files through the `load_part()` function.
+If you want to take advantage of simple asset management it is possible to load asset files through the `theme::part()` function.
 
 **eg.**
 
-Call `load_part( 'header',array( ... 'assets'=>'default') );` from a page template or post type. Include more than one file like so `default,extra,file` each name should reflect a file in the bundles folder without the .php extension.
+Call `theme::part( 'header',array( ... 'assets'=>'default') );` from a page template or post type. Include more than one file like so `default,extra,file` each name should reflect a file in the bundles folder without the .php extension.
 
 At a minimum the default.php file should be included with every theme.
 
@@ -47,7 +47,7 @@ License URI: license.txt
 
 
 ## Parts
-To load a part you can call `load_part( 'name' );` from any file, including other parts. Parts can accept an array of data `load_part( 'name', array('title'=>'My Home Page', 'assets'=>'default'))`
+To load a part you can call `theme::part( 'name' );` from any file, including other parts. Parts can accept an array of data `theme::part( 'name', array('title'=>'My Home Page', 'assets'=>'default'))`
 
 This will make `$title` and `$assets` available in your part.
 
@@ -59,7 +59,7 @@ Some common parts would include **header, footer, and sidebar**
 * part-footer.php
 * part-sidebar.php
 
-To help keep your theme organized you can keep your partials in a folder like this `load_part( 'partials/name' );`.
+To help keep your theme organized you can keep your partials in a folder like this `theme::part( 'partials/name' );`.
 
 ## Template
 The following comment block will set Template meta data.
