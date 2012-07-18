@@ -7,7 +7,8 @@ Your theme may require data from other services in your tempaltes, possibly even
 
 A really good example of a tempalte model might be API interactions like in the Serpent API.
 
-` class git_model {
+```
+class git_model {
 	public function download()
 	{
 		if ( !defined( 'CHECK_TIMEOUT') ) define( 'CHECK_TIMEOUT', 5 );
@@ -19,7 +20,8 @@ A really good example of a tempalte model might be API interactions like in the 
 		
 		return $git_downloads;
 	}
-} `
+}
+```
 
 **You can call your modle like this**
 $git = theme::model('git');
