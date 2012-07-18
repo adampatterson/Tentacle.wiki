@@ -25,14 +25,14 @@ class git_model {
 }
 ```
 
-**You can call your modle like this**
+**You can call your model like this**
 ```
 $git = theme::model('git');
 $download = $git->download();
 ```
 
 ## Helper
-Every theme will look for and load your `functions.php` file. Helpers are in many ways reusable chunks of code. If you theme requires a set group of helpers to he loaded you could do so in your `functions.php`.
+Every theme will look for and load your `functions.php` file. Helpers are in many ways reusable chunks of code. If your theme requires a set group of helpers to be loaded you could do so in your `functions.php`.
 
 All of your helpers must be located in a folder in your theme called **helper**.
 
@@ -46,7 +46,7 @@ All of your helpers must be located in a folder in your theme called **helper**.
 ## Library
 Your theme could require a PHP library that is not included by default.
 
-All of your libraries must be located in a folder in your theme called **library** containing a folder wit hthe library code inside.
+All of your libraries must be located in a folder in your theme called **library** containing a folder with the library code inside.
 
 /theme/
 /theme/library/
