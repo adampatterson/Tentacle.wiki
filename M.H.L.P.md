@@ -2,6 +2,8 @@ What is M.H.L.P?
 
 M.H.L.P stands for Model, Helper, Library, Partial.
 
+See the [[Coding Standards]] section for how to properly name your models.
+
 ## Model
 Your theme may require data from other services in your tempaltes, possibly even custom queries agains the database. Rather than handling this inline or modifying the core models you can load models in your themes.
 
