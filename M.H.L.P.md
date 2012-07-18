@@ -24,11 +24,46 @@ class git_model {
 ```
 
 **You can call your modle like this**
-```$git = theme::model('git');
-$download = $git->download();```
+```
+$git = theme::model('git');
+$download = $git->download();
+```
 
 ## Helper
+Every theme will look for and load your `functions.php` file. Helpers are in many ways reusable chunks of code. If you theme requires a set group of helpers to he loaded you could do so in your `functions.php`.
+
+All of your helpers must be located in a folder in your theme called **helper**.
+
+/theme/
+/theme/helpers/
+/theme/helpers/file.php
+
+**Loading a helper:**
+theme::helper('file');
 
 ## Library
+Your theme could require a PHP library that is not included by default.
 
-## Partial
+All of your libraries must be located in a folder in your theme called **library** containing a folder wit hthe library code inside.
+
+/theme/
+/theme/library/
+/theme/library/folder/file.php
+
+**Loading a library**
+theme::library("folder","file");
+
+## Partial ( See [[Template Structure]] )
+To load a part you can call `theme::part( 'name' );` from any file, including other parts. Parts can accept an array of data `theme::part( 'name', array('title'=>'My Home Page', 'assets'=>'default'))`
+
+This will make `$title` and `$assets` available in your part.
+
+Objects and Arrays can also be passed to parts `array('array_data'=>$array)`
+
+Some common parts would include **header, footer, and sidebar** 
+
+* part-header.php
+* part-footer.php
+* part-sidebar.php
+
+To help keep your theme organized you can keep your partials in a folder like this `theme::part( 'partials/name' );`.
