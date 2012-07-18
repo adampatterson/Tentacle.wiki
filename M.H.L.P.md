@@ -5,7 +5,7 @@ M.H.L.P stands for Model, Helper, Library, Partial.
 ## Model
 Your theme may require data from other services in your tempaltes, possibly even custom queries agains the database. Rather than handling this inline or modifying the core models you can load models in your themes.
 
-A really good example of a tempalte model might be API interactions.
+A really good example of a tempalte model might be API interactions like in the Serpent API.
 
 `class git_model {
 	public function download()
