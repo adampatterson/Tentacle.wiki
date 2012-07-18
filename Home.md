@@ -26,6 +26,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
            * [[Triggers]]
   * [[Scaffolding Structure]]
   * [[Template Structure]]
+     * [[MVL]]
      * [[Standard Data]]
      * [[Page Meta]]
      * [[Scaffolded Data]]
