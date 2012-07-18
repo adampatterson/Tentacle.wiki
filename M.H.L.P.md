@@ -36,9 +36,9 @@ Every theme will look for and load your `functions.php` file. Helpers are in man
 
 All of your helpers must be located in a folder in your theme called **helper**.
 
-/theme/
-/theme/helpers/
-/theme/helpers/file.php
+* /theme/
+* /theme/helpers/
+* /theme/helpers/file.php
 
 **Loading a helper:**
 `theme::helper('file');`
@@ -48,9 +48,9 @@ Your theme could require a PHP library that is not included by default.
 
 All of your libraries must be located in a folder in your theme called **library** containing a folder with the library code inside.
 
-/theme/
-/theme/library/
-/theme/library/folder/file.php
+* /theme/
+* /theme/library/
+* /theme/library/folder/file.php
 
 **Loading a library**
 `theme::library("folder","file");`
