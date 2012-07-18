@@ -39,7 +39,7 @@ All of your helpers must be located in a folder in your theme called **helper**.
 /theme/helpers/file.php
 
 **Loading a helper:**
-theme::helper('file');
+`theme::helper('file');`
 
 ## Library
 Your theme could require a PHP library that is not included by default.
@@ -51,7 +51,7 @@ All of your libraries must be located in a folder in your theme called **library
 /theme/library/folder/file.php
 
 **Loading a library**
-theme::library("folder","file");
+`theme::library("folder","file");`
 
 ## Partial ( See [[Template Structure]] )
 To load a part you can call `theme::part( 'name' );` from any file, including other parts. Parts can accept an array of data `theme::part( 'name', array('title'=>'My Home Page', 'assets'=>'default'))`
