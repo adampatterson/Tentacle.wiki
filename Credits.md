@@ -19,13 +19,13 @@
 ***
 * Chyrp CMS
 * jQuery
+* SCSS/LESS
 * Dingo Framework
 * Bootstrap, from Twitter
-* CKEditor
+* Tiny MCE
 * Code Mirror
 * HTML5 Shive
 * Sisyphus
-* Spin
 * Modernizer
 * jQuery History
 * jQuery Validate
