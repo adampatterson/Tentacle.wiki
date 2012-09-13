@@ -28,44 +28,6 @@ The **name** is converted from **This Input** to **this_input** and is used in t
 * required
   
 ## $scaffold_data
-Array
-```
-$scaffold_data = array(
-	'display' => 'admin',
-	'paged' => 'paged',
-	'posts_per_page' => 2,
-	'name' => array(				
-		'name' => 'Name',
-		'input' => 'input',
-		'type' => 'text',
-		'notes' => 'This is a note'
-		),
-	'password' => array(
-		'name' => 'Password',
-		'input' => 'input',
-		'type' => 'password',
- 		'notes' => 'This is another'
-		),
-	'country' => array(                
-		'name' => 'Countryn',
-		'input' => 'option',
-		'notes' => 'Option notes.',
-		'options' => array ('Canada', 'USA', 'Mexico', 'UK', 'Japan')
-        ),
-	'message' => array(				
-		'name' => 'Message',
-		'input' => 'multiline',
-		'type' => 'text',
-		'notes' => 'Yes, more notes.'
-		),
-	'button' => array(				
-		'button_name' => 'Button Name',
-		'type' => 'button',
-		'input' => 'input'
-		),
-	);
-```
-
 YAML
 ```
 $scaffold_data = '
