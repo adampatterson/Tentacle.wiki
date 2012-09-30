@@ -1,6 +1,8 @@
 ## Beta
 
 ### Key bug fixes and changes
+ + Transient Data
+ + Fulltext search
  + Module system added
   + functionality needs to be documented and embedded in the CMS on the admin side as well as making certain triggers/hooks available to the front end.
  + Subdirectory installation without configuration now supported
