@@ -1,0 +1,1 @@
+Source: https://github.com/adampatterson/Tentacle/blob/beta-wip/application/helper/module.php
