@@ -5,3 +5,5 @@ Transient data offers a simple and standardized way of storing cached data in th
     $cache->get( 'key' );
 
     $cache->delete( 'key' );
+
+Source: https://github.com/adampatterson/Tentacle/blob/beta-wip/application/helper/cache.php
