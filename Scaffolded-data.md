@@ -20,7 +20,7 @@ Meta Object
 )
 ```
 
-Can be created from the following $scaffolding_data array.
+Can be created from the following $scaffolding_data YAML.
 
 ```
 $scaffold_data = '
