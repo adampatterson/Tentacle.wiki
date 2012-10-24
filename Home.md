@@ -21,6 +21,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
   * [[Features]]
   * [[API's]]
      * [[Shortcode]]
+     * [[Transient Data]]
      * [[Modules]]
            * [[Planned Core Modules]]
            * [[Triggers]]
