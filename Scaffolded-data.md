@@ -23,27 +23,26 @@ Meta Object
 Can be created from the following $scaffolding_data array.
 
 ```
-$scaffold_data = array(
-	'display' => 'admin',
-	'name' => array(				
-		'name' => 'Name',
-		'input' => 'input',
-		'type' => 'text',
-		'notes' => 'This is a note'
-		),
-	'country' => array(
-		'name' => 'Country',
-		'input' => 'input',
-		'type' => 'text',
-		'notes' => 'This is a note'
-		),
-	'twitter' => array(
-		'name' => 'Twitter',
-		'input' => 'input',
-		'type' => 'text',
-		'notes' => 'This is a note'
-		),
-	);
+$scaffold_data = '
+display: admin
+name:
+  name: Name
+  input: input
+  type: text
+  notes: Full Name
+country:
+  name: Country
+  input: option
+  notes: Option notes.
+  options:
+    - Canada
+    - USA
+    - UK
+twitter:
+  name: Twitter
+  input: input
+  type: text
+  notes: Twitter username, without the @ symbol.';
 ```
 
 To display the data simply call the object node like so. `<?= $page_meta->name ?>` will output **Adam Patterson**.
