@@ -18,11 +18,12 @@
 ### Hommage
 ***
 * Chyrp CMS
+* WordPress
 * jQuery
 * SCSS/LESS
 * Dingo Framework
 * Bootstrap, from Twitter
-* Tiny MCE
+* Raptor Editor
 * Code Mirror
 * HTML5 Shive
 * Sisyphus
@@ -30,3 +31,5 @@
 * jQuery History
 * jQuery Validate
 * jQuery Input Tags
+* jQuery Filedrop
+* phpass

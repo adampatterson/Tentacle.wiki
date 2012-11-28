@@ -1,4 +1,4 @@
-**This list is a work in progress.**
+**This list is a work in progress, Most of these triggers are not functianal.**
 
 ### Admin
 * admin_header
