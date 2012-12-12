@@ -23,6 +23,7 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
      * [[Shortcode]]
      * [[Transient Data]]
      * [[Modules]]
+           * [[Creating a Module]]
            * [[Planned Core Modules]]
            * [[Triggers]]
   * [[Scaffolding Structure]]
