@@ -20,14 +20,18 @@ author:
 The one main stipulation is that the {module_name} must be the same as the folder that the info.yaml is located in and mist be the same value of **name:**.
 
 ## {module_name}/{module_name}.php
-
+Read more on the triggers available [[Triggers]].
 ``` 
 <?php
 class {module_name} extends Modules {
 
     public function __init() {
+        $this->addAlias("preview","{function_name}");
         // Code block
     }
 
+    public function {function_name}() {
+        // Code block
+    }
 }
 ```
