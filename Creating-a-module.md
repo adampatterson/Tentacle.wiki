@@ -6,7 +6,7 @@ Creating a module at the low level is very simple.
 
 The info.yaml file must contain the following valid YAML.
 
-## info.yaml
+## {module_name}/info.yaml
 ```
 name: {module_name}
 url: http://tentaclecms.com
@@ -19,7 +19,7 @@ author:
 
 The one main stipulation is that the {module_name} must be the same as the folder that the info.yaml is located in and mist be the same value of **name:**.
 
-## {module_name}.php
+## {module_name}/{module_name}.php
 
 ``` 
 <?php
