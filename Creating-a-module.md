@@ -31,7 +31,13 @@ First we need to create a class that matches the modules name.
 
 You can now create two functions, One called **__init()** which is a [magic method](http://php.net/manual/en/language.oop5.magic.php) and the onther being the function you want to trigger **{function_name}**. Both must be public functions so that they can be called from external files.
 
-Any time the {module_name}.php file is loaded the **__init()** function is called.
+Any time the {module_name}.php file is loaded the **__init()** function is called. Lets add `$this->addAlias("preview","{function_name}");`.
+
+**$this->addAlias** is part of the hooks and triggers available in Tentacle, the hook "preview" will trigger {function_name}.
+
+As a note, Functions called through aliases must return a value. Think them as a path or stream, without passing the data on the path is blocked.
+
+This of course is up to your discretion.
 
 Read more on the triggers available [[Triggers]].
 ``` 
