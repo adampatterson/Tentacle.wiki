@@ -5,12 +5,20 @@
 Its goal is to help web professionals and small businesses create fast and flexible websites with the user in mind.
 For more info, be sure to checkout out the official website [http://tentaclecms.com](http://tentaclecms.com).
 
+<table width="100%">
+  <tr>
+   <td valign="top">
  * [[Reporting a bug]]
  * [[Changelog]]
  * [[Roadmap]]
  * [[Philosophy]]
  * [[Personas]]
- * [[Knowledge Base]]
+ * [[Credits]]
+ * [[Hommage]]
+ * [[License]]
+   </td>
+   <td valign="top">
+* [[Knowledge Base]]
   * [[Release Versioning]]
   * [[Browser Compatibility]]
   * [[Server Requirements]]
@@ -35,6 +43,12 @@ For more info, be sure to checkout out the official website [http://tentaclecms.
      * [[Blog Loop]]
      * [[How content is parsed]]
   * [[Navigation]]
- * [[Credits]]
- * [[Hommage]]
- * [[License]]
+   </td>
+   <td valign="top">
+
+   </td>
+ </tr>
+</table>
+
+
+ 
