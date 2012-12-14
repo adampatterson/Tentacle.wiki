@@ -34,7 +34,7 @@ h3. [[API's]]
 * [[Shortcode]]
 * [[Transient Data]]
 * [[Plugins]]
-** [[Creating a Plugins]]
+** [[Creating a Plugin]]
 ** [[Planned Core Plugins]]
 ** [[Triggers]]
 
