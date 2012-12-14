@@ -20,7 +20,7 @@ h3. General
    </td>
    <td valign="top">
 
-h3. Knowledge Base
+h3. [[Knowledge Base]]
 ** [[Release Versioning]]
 ** [[Browser Compatibility]]
 ** [[Server Requirements]]
@@ -29,7 +29,18 @@ h3. Knowledge Base
 ** [[Installation]]
 ** [[Upgrading]]
 ** [[Features]]
-** [[Template Structure]]
+   </td>
+   <td valign="top">
+
+h3. [[API's]]
+** [[Shortcode]]
+** [[Transient Data]]
+** [[Modules]]
+*** [[Creating a Module]]
+*** [[Planned Core Modules]]
+*** [[Triggers]]
+
+h3. ** [[Template Structure]]
 *** [[M.H.L.P]]
 *** [[Standard Data]]
 *** [[Page Meta]]
@@ -38,17 +49,6 @@ h3. Knowledge Base
 *** [[Blog Loop]]
 *** [[How content is parsed]]
 ** [[Navigation]]
-   </td>
-   <td valign="top">
-
-h3. API's
-** [[Shortcode]]
-** [[Transient Data]]
-** [[Modules]]
-*** [[Creating a Module]]
-*** [[Planned Core Modules]]
-*** [[Triggers]]
-
    </td>
  </tr>
 </table>
