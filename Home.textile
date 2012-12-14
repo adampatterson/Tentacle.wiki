@@ -8,6 +8,7 @@ For more info, be sure to checkout out the official website "http://tentaclecms.
 <table width="100%">
   <tr>
    <td valign="top">
+h3. General
 * [[Reporting a bug]]
 * [[Changelog]]
 * [[Roadmap]]
@@ -18,7 +19,8 @@ For more info, be sure to checkout out the official website "http://tentaclecms.
 * [[License]]
    </td>
    <td valign="top">
-* [[Knowledge Base]]
+
+h3. Knowledge Base
 ** [[Release Versioning]]
 ** [[Browser Compatibility]]
 ** [[Server Requirements]]
@@ -27,25 +29,25 @@ For more info, be sure to checkout out the official website "http://tentaclecms.
 ** [[Installation]]
 ** [[Upgrading]]
 ** [[Features]]
-** [[API's]]
-*** [[Shortcode]]
-*** [[Transient Data]]
-*** [[Modules]]
-**** [[Creating a Module]]
-**** [[Planned Core Modules]]
-**** [[Triggers]]
-*** [[Scaffolding Structure]]
-*** [[Template Structure]]
-**** [[M.H.L.P]]
-**** [[Standard Data]]
-**** [[Page Meta]]
-**** [[Scaffolded Data]]
-**** [[Blog Loop]]
-**** [[How content is parsed]]
-*** [[Navigation]]
    </td>
    <td valign="top">
 
+h3. API's
+** [[Shortcode]]
+** [[Transient Data]]
+** [[Modules]]
+*** [[Creating a Module]]
+*** [[Planned Core Modules]]
+*** [[Triggers]]
+** [[Scaffolding Structure]]
+** [[Template Structure]]
+*** [[M.H.L.P]]
+*** [[Standard Data]]
+*** [[Page Meta]]
+*** [[Scaffolded Data]]
+*** [[Blog Loop]]
+*** [[How content is parsed]]
+** [[Navigation]]
    </td>
  </tr>
 </table>
