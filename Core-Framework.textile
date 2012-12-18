@@ -1,12 +1,12 @@
 <table width="100%">
   <tr>
    <td valign="top">
-**Getting Started**
+h3. Getting Started
 * [[Installation]]
 * [[Fancy URLs]]
 * [[Hello, World!]]
 
-**Basic Concepts**
+h3. Basic Concepts
 * [[Controllers]]
 * [[Views]]
 * [[Models]]
@@ -15,14 +15,14 @@
 * [[Routes]]
 * [[Current Page]]
 
-**Core Classes**
+h3. Core Classes
 * [[Input]]
 * [[Cookie]]
 * [[Route]]
 
 </td>
    <td valign="top">
-**Databasing**
+h3. Database
 * [[Configuration]]
 * [[Basic Functions]]
 * [[Object Oriented Databasing]]
@@ -38,7 +38,8 @@
 * [[Basic ORM]]
 </td>
    <td valign="top">
-**Libraries**
+
+h3. Libraries
 * [[URL]]
 * [[Sessions]]
 * [[User Authentication]]
