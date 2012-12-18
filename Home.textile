@@ -37,7 +37,7 @@ h3. [[API's]]
 ** [[Creating a Plugin]]
 ** [[Planned Core Plugins]]
 ** [[Triggers]]
-* [[Dingo]]
+* [[Core Framework]]
 
 h3. [[Template Structure]]
 * [[M.H.L.P]]
