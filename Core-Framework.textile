@@ -1,5 +1,4 @@
 Dingo is a Rapid Development Application Framework written in PHP. Dingo allows you to create dynamic websites easily and quickly.
-
 <table width="100%">
   <tr>
    <td valign="top">
