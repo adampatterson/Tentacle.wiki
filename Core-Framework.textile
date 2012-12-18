@@ -2,6 +2,7 @@ _Dingo is a Rapid Development Application Framework written in PHP. Dingo allows
 <table width="100%">
   <tr>
    <td valign="top">
+
 h3. Getting Started
 * [[Installation]]
 * [[Fancy URLs]]
