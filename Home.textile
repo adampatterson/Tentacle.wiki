@@ -27,6 +27,11 @@ h3. [[Knowledge Base]]
 * [[Installation]]
 * [[Upgrading]]
 * [[Features]]
+
+h3. Libraries
+* "SmartyPants":http://michelf.ca/projects/php-smartypants/
+* "PHPass":http://www.openwall.com/phpass/
+
    </td>
    <td valign="top">
 
@@ -38,7 +43,6 @@ h3. [[API's]]
 ** [[Planned Core Plugins]]
 ** [[Triggers]]
 * [[Core Framework]]
-* "SmartyPants":http://michelf.ca/projects/php-smartypants/
 
 h3. [[Template Structure]]
 * [[M.H.L.P]]
