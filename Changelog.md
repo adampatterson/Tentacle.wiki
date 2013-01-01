@@ -1,10 +1,10 @@
 ## Beta
 
 ### Key bug fixes and changes
-###January 01, 2013
+####January 01, 2013
 + Fixed update post [date issues](https://github.com/adampatterson/Tentacle/issues/129)
 
-###December 31, 2012
+####December 31, 2012
 + Rendering output cleanup for display and working on editing. ( helper/format.php )
 + Standardized post status of publish/ed cleaned up the serpent model.
 + Added some helper functions _p _s
@@ -13,13 +13,13 @@
 + Fix for post/page meta !=
 + Added WordPress import to Settings/ navigation.
 
-###December 30, 2012
+####December 30, 2012
 + Added kses-0.2.2
 
-###December 28, 2012
+####December 28, 2012
 + Fix for character encoding, and media URLS in WordPress import.
 
-###December 27, 2012
+####December 27, 2012
 + Fixed an issue where pulling back a snippet resulted in an error.
 + Fix for pulling back single taxonomies, IDs come across as strings so they were being looked up as slugs.
 + Fix Manage category page was returning all taxonomies, It now brings back only categories.
@@ -28,49 +28,49 @@
 + Added import WordPress content in the Admin settings navigation
 + Added support for uploading WordPress WXR files
 
-###December 26, 2012
+####December 26, 2012
 + Import content from WordPress WXR files
 
-###December 20, 2012
+####December 20, 2012
 + Core email cleanup ( image path changes )
 
-###December 18, 2012
+####December 18, 2012
 + Post model cleanup
 
-###December 16, 2012
+####December 16, 2012
 + Version 0.9
 + Taxonomy optimizations
 
-###December 16, 2012
+####December 16, 2012
 + Updated Nested sortable to 1.3.4 > 1.3.5
 + Can update media
 + Added support for [Blog URI](https://github.com/adampatterson/Tentacle/issues/127)
 
-###December 15, 2012
+####December 15, 2012
 + Admin view cleanup
 + Taxonomy Updates
 
-###December 13, 2012
+####December 13, 2012
 + Refactored Modules to Plugins
 + Documentation Updates
 
-###December 11, 2012
+####December 11, 2012
 + Plugins can create views in the admin side.
 
-###December 08, 2012
+####December 08, 2012
 + Serpent URL updates to reflect [download stat changes](https://github.com/adampatterson/Serpent/issues/14).
 
-###December 07, 2012
+####December 07, 2012
 + Various Install fixes
 + Corrected an error with the password hashing process
 
-###December 02, 2012
+####December 02, 2012
 + Implemented Snoopy to manage HTTP requests
 + Orient images with EXIF ( JPG ) 
 + Improved image processing performance
 + Media model adds serialized EXIF data for supported images.
 
-###November 30, 2012
+####November 30, 2012
 + Added server stats to the install and upgrade process
 + If an asset called from a template is empty then we won't load it.
 
@@ -202,69 +202,3 @@
 ####September 30, 2012
 + Added Object caching ( Transient Data )
 + Documentation Update
-
-####Previous
- + Transient Data API
- + Fulltext search
- + Module system added
-   + functionality needs to be documented and embedded in the CMS on the admin side as well as making certain triggers/hooks available to the front end.
- + Subdirectory installation without configuration now supported
- + Can install on HTTP servers with ports other than 80
- + Consolidated configuration Deployment and Development modes.
- + Updated CodeMirror to v2.2
- + Replaced CKE with TinyMCE in favor of their external API
-  + media manager in progress
- + Users can update their password
- + Snippets can be displayed in content using short codes. `[snippet slug=slug_name]` ( not hooked up to the front end )
- + Snippets can be displayed using `get_snippet( 'slug_name' );`
- + Edit posts
-  + Update post type
-  + Update categories
- + Install via curl get.tcms.me | sh
- + Unlimited page depth
-  + Updated navigation tree to include the current page status
- + Schedule post date
- + body_class()
-  + Improved
- + Tag content
-
-## Updated docs
-## Welcome to the Tentacle wiki!
-
-**Tentacle is an OpenSource Content Management System.**
-
-Its goal is to help web professionals and small businesses create fast and flexible websites with the user in mind.
-For more info, be sure to checkout out the official website [http://tentaclecms.com](http://tentaclecms.com).
-
- * [[Reporting a bug]]
- * [[Changelog]]
- * [[Roadmap]]
- * [[Philosophy]]
- * [[Personas]]
- * [[Knowledge Base]]
-  * [[Release Versioning]]
-  * [[Browser Compatibility]]
-  * [[Server Requirements]]
-  * [[Contributing to Tentacle CMS]]
-  * [[Coding Standards]]
-  * [[Installation]]
-  * [[Upgrading]]
-  * [[Features]]
-  * [[API's]]
-     * [[Shortcode]]
-     * [[Transient Data]]
-     * [[Modules]]
-           * [[Planned Core Modules]]
-           * [[Triggers]]
-  * [[Scaffolding Structure]]
-  * [[Template Structure]]
-     * [[M.H.L.P]]
-     * [[Standard Data]]
-     * [[Page Meta]]
-     * [[Scaffolded Data]]
-     * [[Blog Loop]]
-     * [[How content is parsed]]
-  * [[Navigation]]
- * [[Credits]]
- * [[Hommage]]
- * [[License]]]
