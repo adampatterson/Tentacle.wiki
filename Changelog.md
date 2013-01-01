@@ -9,7 +9,7 @@
 + Updated helper/image.php
 
 ####November 24, 20012
-+ Added rout regec patterns
++ Added rout regex patterns
 + Code cleanup
 + Documentation
 
