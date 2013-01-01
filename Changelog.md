@@ -1,6 +1,43 @@
 ## Beta
 
 ### Key bug fixes and changes
+###December 16, 2012
++ Version 0.9
++ Taxonomy optimizations
+
+###December 16, 2012
++ Updated Nested sortable to 1.3.4 > 1.3.5
++ Can update media
++ Added support for [Blog URI](https://github.com/adampatterson/Tentacle/issues/127)
+
+###December 15, 2012
++ Admin view cleanup
++ Taxonomy Updates
+
+###December 13, 2012
++ Refactored Modules to Plugins
++ Documentation Updates
+
+###December 11, 2012
++ Plugins can create views in the admin side.
+
+###December 08, 2012
++ Serpent URL updates to reflect [download stat changes](https://github.com/adampatterson/Serpent/issues/14).
+
+###December 07, 2012
++ Various Install fixes
++ Corrected an error with the password hashing process
+
+###December 02, 2012
++ Implemented Snoopy to manage HTTP requests
++ Orient images with EXIF ( JPG ) 
++ Improved image processing performance
++ Media model adds serialized EXIF data for supported images.
+
+###November 30, 2012
++ Added server stats to the install and upgrade process
++ If an asset called from a template is empty then we won't load it.
+
 ####November 25, 20012
 + Version 0.8.5
 + Added jQuery file drop
