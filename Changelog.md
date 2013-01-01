@@ -1,8 +1,23 @@
 ## Beta
 
 ### Key bug fixes and changes
+###January 01, 2013
++ Fixed update post [date issues](https://github.com/adampatterson/Tentacle/issues/129)
+
+###December 31, 2012
++ Rendering output cleanup for display and working on editing. ( helper/format.php )
++ Standardized post status of publish/ed cleaned up the serpent model.
++ Added some helper functions _p _s
++ Added get::option('blog_uri') where needed
++ Fixed an error in common/ date::current('minute')
++ Fix for post/page meta !=
++ Added WordPress import to Settings/ navigation.
+
+###December 30, 2012
++ Added kses-0.2.2
+
 ###December 28, 2012
-+ #108 fix for character encoding, and media URLS in old content.
++ Fix for character encoding, and media URLS in WordPress import.
 
 ###December 27, 2012
 + Fixed an issue where pulling back a snippet resulted in an error.
