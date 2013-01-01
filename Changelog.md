@@ -1,6 +1,27 @@
 ## Beta
 
 ### Key bug fixes and changes
+###December 28, 2012
++ #108 fix for character encoding, and media URLS in old content.
+
+###December 27, 2012
++ Fixed an issue where pulling back a snippet resulted in an error.
++ Fix for pulling back single taxonomies, IDs come across as strings so they were being looked up as slugs.
++ Fix Manage category page was returning all taxonomies, It now brings back only categories.
++ Updated escapeStr to string::escape_string
++ Fix, draft status blog posts were being shown on the blog page.
++ Added import WordPress content in the Admin settings navigation
++ Added support for uploading WordPress WXR files
+
+###December 26, 2012
++ Import content from WordPress WXR files
+
+###December 20, 2012
++ Core email cleanup ( image path changes )
+
+###December 18, 2012
++ Post model cleanup
+
 ###December 16, 2012
 + Version 0.9
 + Taxonomy optimizations
