@@ -31,6 +31,7 @@ h3. [[Knowledge Base]]
 h3. Libraries
 * "SmartyPants":http://michelf.ca/projects/php-smartypants/
 * "PHPass":http://www.openwall.com/phpass/
+* "Kses":http://sourceforge.net/projects/kses
 
    </td>
    <td valign="top">
