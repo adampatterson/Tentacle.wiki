@@ -26,4 +26,4 @@ The data from these extra inputs is saved under the **posts_meta** in the databa
 * notes
 * required
   
-Read more on the [[Scaffolding Data]]
+Read more on the [[Scaffolded Data]]
