@@ -2,11 +2,11 @@ Further instructions on the scaffold data can be found here: [[Scaffolding Struc
 
 Scaffolded data is saved independently from the regular post data, this is to help search-ability as this data is stored as a serialized array.
 
-To load this data in a template we can use the following:
+The date is loaded in the page controller:
 
 ```
 $post = load::model ( 'page' );
-$page_meta = $post->get_page_meta( $post->id ); ?>
+$post_meta = $post->get_page_meta( $post->id ); ?>
 ```
 
 An Object like this is returned: 
@@ -20,7 +20,7 @@ Meta Object
 )
 ```
 
-To display the data simply call the object node like so. `<?= $page_meta->name ?>` would output **Adam Patterson**.
+To display the data simply call the object node like so. `<?= $poge_meta->name ?>` would output **Adam Patterson**.
 
 The above object was created from the following Scaffolding data YAML. As you can see you wont have to extend, register or modify any code. Scaffolding simply works.
 
