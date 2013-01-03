@@ -20,7 +20,7 @@ Meta Object
 )
 ```
 
-To display the data simply call the object node like so. `<?= $page_meta->name ?>` will output **Adam Patterson**.
+To display the data simply call the object node like so. `<?= $page_meta->name ?>` would output **Adam Patterson**.
 
 The above object was created from the following $scaffolding_data YAML. As you can see we are not extending any functionality, or registering and new content.
 
