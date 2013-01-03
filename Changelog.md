@@ -1,6 +1,11 @@
 ## Beta
 
 ### Key bug fixes and changes
+####January 02, 2013
++ Refactored Scaffolding
++ No longer uses a variable containing YAML
++ Template files are no longer required to be wrapped in an if() statement 
+
 ####January 01, 2013
 + Fixed update post [date issues](https://github.com/adampatterson/Tentacle/issues/129)
 
