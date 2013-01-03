@@ -1,15 +1,14 @@
-Scaffolding is a way of configuring the admin page, Each template file can have a **$scaffold_data** array.
+Scaffolding is a way of adding custom date to your page templates, In order to activate the Scaffolding feature you simply include a PHP Docblock rite after the Template meta data.
 
-The data from these extra inputs is saved to the data base under the **posts_meta**.
+The data from these extra inputs is saved under the **posts_meta** in the database.
 
-The **name** is converted from **This Input** to **this_input** and is used in the template to call the data.
 
 ## Options
 * display
   * Admin
   * Front
 * paged
-  * singlee
+  * single
   * paged
 * posts_per_page
   * Per Page
@@ -27,38 +26,4 @@ The **name** is converted from **This Input** to **this_input** and is used in t
 * notes
 * required
   
-## $scaffold_data
-YAML
-```
-$scaffold_data = '
-display: admin
-paged: paged
-posts_per_page: 2
-name:
-  name: Name
-  input: input
-  type: text
-  notes: This is a note
-password:
-  name: Password
-  input: input
-  type: password
-  notes: This is another
-country:
-  name: Country
-  input: option
-  notes: Option notes.
-  options:
-    - Canada
-    - USA
-    - UK
-message:
-  name: Message
-  input: multiline
-  type: text
-  notes: Yes, more notes.
-button:
-  button_name: Button Name
-  type: button
-  input: input';
-```
+## Scaffold Data

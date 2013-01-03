@@ -26,14 +26,22 @@ The above object was created from the following $scaffolding_data YAML. As you c
 
 Custom data is set on the page that you will display it.
 
+YAML
 ```
-$scaffold_data = '
+/**
 display: admin
+paged: paged
+posts_per_page: 2
 name:
   name: Name
   input: input
   type: text
-  notes: Full Name
+  notes: This is a note
+password:
+  name: Password
+  input: input
+  type: password
+  notes: This is another
 country:
   name: Country
   input: option
@@ -42,9 +50,14 @@ country:
     - Canada
     - USA
     - UK
-twitter:
-  name: Twitter
-  input: input
+message:
+  name: Message
+  input: multiline
   type: text
-  notes: Twitter username, without the @ symbol.';
+  notes: Yes, more notes.
+button:
+  button_name: Button Name
+  type: button
+  input: input
+*/
 ```
