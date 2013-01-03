@@ -22,9 +22,9 @@ Meta Object
 
 To display the data simply call the object node like so. `<?= $page_meta->name ?>` would output **Adam Patterson**.
 
-The above object was created from the following $scaffolding_data YAML. As you can see we are not extending any functionality, or registering and new content.
+The above object was created from the following Scaffolding data YAML. As you can see you wont have to extend, register or modify any code. Scaffolding simply works.
 
-Custom data is set on the page that you will display it.
+Custom data is set on the page template that you will be rendering it. 
 
 YAML
 ```
