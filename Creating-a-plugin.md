@@ -1,5 +1,5 @@
 ## Intorcuction
-Tentacle has a really great hook and filter system that the great guys over at [Chyrp](http://chyrp.net) built. Plugins can take full advantage of all core features in Tentacle.
+Tentacle has a really great event and trigger system based off the code by the guys at [Fuel](http://fuelphp.com/). Plugins can take full advantage of all core features in Tentacle.
 
 ## Minimum required files
 Every plugin must have these two files to start, there must be a php file with the same name as the folder its in.
@@ -25,33 +25,94 @@ This information is displayed in the **admin/settings_plugin/** page
 ## {plugin_name}.php
 This is the brains of the whole operation, Everything your plugin does will be controlled here.
 
-First we need to create a class that matches the plugins name.
+A bare bones plugin will be comprised of two elements, The registration of an event, and the actual event that is triggered.
 
-`class {plugin_name} extends Plugins {..`
+**Registering an event:**
 
-You can now create two functions, One called **__init()** which is a [magic method](http://php.net/manual/en/language.oop5.magic.php) and the onther being the function you want to trigger **{function_name}**. Both must be public functions so that they can be called from external files.
+`event::register('event_name', 'function_name');`
 
-Any time the {plugin_name}.php file is loaded the **__init()** function is called. Lets add `$this->addAlias("preview","{function_name}");`.
+It is also possible to set a priority on your registered events, 1-9 where 9 is the least important.
 
-**$this->addAlias** is part of the hooks and triggers available in Tentacle, the hook "preview" will trigger {function_name}.
-
-As a note, Functions called through aliases must return a value. Think them as a path or stream, without passing the data on the path is blocked.
-
-This of course is up to your discretion.
-
-Read more on the triggers available [[Triggers]].
-``` 
+```
 <?php
-class {plugin_name} extends Plugins {
+# Register an event
+event::register('event_name', 'example::call_one', 9);
+event::register('event_name', 'example::call_two', 8);
 
-    public function __init() {
-        $this->addAlias("preview","{function_name}");
-        // Code block
+# Event to be triggered
+class example
+{
+	static function call_one($data = '')
+    {
+        echo 'one ';
     }
 
-    public function {function_name}() {
-        // Code block
-        return $something;
+    static function call_two()
+    {
+        echo 'two ';
     }
 }
+```
+
+**Triggering an event**
+The above example would be called as such `event::trigger('event_name');` and output **two one**.
+
+Read more on the triggers available [[Triggers]].
+
+## Callback
+These are more or less from the Fuel PHP documentation but show other examples.
+
+```
+// Define two even calbacks
+function callback_one()
+{
+    echo 'callback one ';
+}
+
+function callback_two()
+{
+    echo 'callback two <br />';
+}
+
+// Register the events to "event_one"
+event::register('event_one', 'callback_one');
+event::register('event_one', 'callback_two');
+
+// Unregister callback one
+event::unregister('event_one', 'callback_one');
+
+// Trigger the event
+event::trigger('event_one');
+// This will only echo "callback two"
+
+// Unregister all callbacks from "event_one";
+event::unregister('event_one');
+
+event::trigger('my_event');
+// Will output nothing.
+```
+
+## Trigger with Data
+```
+$data = 'boom';
+
+event::register('event_two', 'callback_one');
+
+// Trigger the event
+event::trigger('event_two', $data);
+```
+
+## Test if an event exists
+`var_dump(event::has_events('event_two'));`
+
+## Trigger a method inside a class
+```
+class test_plugin{
+    static function call_me(){
+        echo 'maybe';
+    }
+}
+event::register('event_three', 'test_plugin::call_me');
+
+event::trigger('event_three');
 ```
