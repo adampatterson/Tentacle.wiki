@@ -42,7 +42,7 @@ event::register('event_name', 'example::call_two', 8);
 # Event to be triggered
 class example
 {
-	static function call_one($data = '')
+	static function call_one()
     {
         echo 'one ';
     }
