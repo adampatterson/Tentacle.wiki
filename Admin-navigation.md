@@ -3,7 +3,7 @@ Plugins from time to time may require settings, something like an API key, or ma
 
 Assuming you have already gone over how to [create a plugin](Creating-a-plugin) you should know how to make a basic plugin by now.
 
-To create a menu item on the admin screen under **plugins/{your_plugin}** could not be simpler.
+To create a menu item on the admin screen under `plugins/{your_plugin}` could not be simpler.
 
 First we will need to register an event under the name `plugin_navigation`, this will be triggered on the admin screen.
 
