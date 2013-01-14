@@ -1,7 +1,7 @@
 ## Introduction
 Plugins from time to time may require settings, something like an API key, or maybe your analytics tracking code.
 
-Assuming you have already gone over [[Creating-a-plugin]] you should know how to make a basic plugin by now.
+Assuming you have already gone over how to [create a plugin](Creating-a-plugin) you should know how to make a basic plugin by now.
 
 To create a menu item on the admin screen under **plugins/{your_plugin}** could not be simpler.
 
