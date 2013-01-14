@@ -38,6 +38,8 @@ h3. Libraries
 
 h3. [[API's]]
 * [[Shortcode]]
+* [[Assets]]
+* [[Logger]]
 * [[Transient Data]]
 * [[Plugins]]
 ** [[Creating a Plugin]]
