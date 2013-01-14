@@ -46,6 +46,9 @@ h3. Plugin
 * plugin_uninstall
 * plugin_navigation
 
+   </td>
+   <td valign="top">
+
 h3. Content
 * content_get
 * content_edit
@@ -78,9 +81,6 @@ h3. Category
 h3. Feed
 * feed_before
 * feed_after
-
-   </td>
-   <td valign="top">
 
    </td>
  </tr>
