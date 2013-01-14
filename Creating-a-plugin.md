@@ -1,4 +1,4 @@
-## Intorcuction
+## Introduction
 Tentacle has a really great event and trigger system based off the code by the guys at [Fuel](http://fuelphp.com/). Plugins can take full advantage of all core features in Tentacle.
 
 ## Minimum required files
