@@ -17,13 +17,13 @@ class analytics
 {
 
     static function settings_nav() {
-	$nav[] = array(
+        $nav[] = array(
             'title'     => 'Analytics',
             'rout'      => 'analytics_settings',
             'uri'       => 'analytics/view'
         );
 
-	$nav[] = array(
+        $nav[] = array(
             'title'     => 'Analytics Two',
             'rout'      => 'analytics_settings_two',
             'uri'       => 'analytics/view'
