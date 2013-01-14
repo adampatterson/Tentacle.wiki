@@ -63,10 +63,11 @@ h3. Notes
 * notes_edit
 * notes_delete
 
-h3. Shortcode
-* shortcode
    </td>
    <td valign="top">
+
+h3. Shortcode
+* shortcode
 
 h3. Snippets
 * snippet_get
