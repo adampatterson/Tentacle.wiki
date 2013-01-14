@@ -1,6 +1,9 @@
 **This list is a work in progress, Most of these triggers are not functianal.**
 
-### Admin
+<table width="100%">
+  <tr>
+   <td valign="top">
+h3. Admin
 * admin_header
 * admin_footer
 * admin_help
@@ -10,40 +13,40 @@
 * admin_dashboard
 * admin_editor
 
-### Email
+h3. Email
 * email_header
 * email_footer
 
-### Core
+h3. Core
  * cron_before
  * cron_end
 
-### Media
+h3. Media
 * image_upload
 * image_process
 
-### Login/Out
+h3. Login/Out
 * login
 * logout
 * lost_password
 * reset_password
 * register_user
 
-### Theme
+h3. Theme
 * theme_header
 * theme_footer
 * theme_options
 * theme_activation
 * body_class
 
-### Plugin
+h3. Plugin
 * plugin_activation
 * plugin_deactivate
 * plugin_install
 * plugin_uninstall
 * plugin_navigation
 
-### Content
+h3. Content
 * content_get
 * content_edit
 * content_delete
@@ -52,26 +55,33 @@
 * content_copy
 * content_revision
 
-### Notes
+h3. Notes
 * notes_add
 * notes_edit
 * notes_delete
 
-### Shortcode
+h3. Shortcode
 * shortcode
 
-### Snippets
+h3. Snippets
 * snippet_get
 * snippet_edit
 * snippet_delete
 * snippet_save
 
-### Category
+h3. Category
 * category_get
 * category_edit
 * category_delete
 * category_save
 
-### Feed
+h3. Feed
 * feed_before
 * feed_after
+
+   </td>
+   <td valign="top">
+
+   </td>
+ </tr>
+</table>
