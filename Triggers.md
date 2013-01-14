@@ -41,6 +41,7 @@
 * plugin_deactivate
 * plugin_install
 * plugin_uninstall
+* plugin_navigation
 
 ### Content
 * content_get
