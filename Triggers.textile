@@ -25,15 +25,15 @@ h3. Media
 * image_upload
 * image_process
 
-   </td>
-   <td valign="top">
-
 h3. Login/Out
 * login
 * logout
 * lost_password
 * reset_password
 * register_user
+
+   </td>
+   <td valign="top">
 
 h3. Theme
 * theme_header
