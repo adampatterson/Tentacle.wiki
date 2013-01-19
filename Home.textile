@@ -45,7 +45,7 @@ h3. [[API's]]
 ** [[Creating a Plugin]]
 ** [[Admin Navigation]]
 ** [[Planned Core Plugins]]
-** [[Triggers]]
+** [[Events]]
 * [[Core Framework]]
 
 h3. [[Template Structure]]
