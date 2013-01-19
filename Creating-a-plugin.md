@@ -27,92 +27,102 @@ This is the brains of the whole operation, Everything your plugin does will be c
 
 A bare bones plugin will be comprised of two elements, The registration of an event, and the actual event that is triggered.
 
-**Registering an event:**
-
-`event::register('event_name', 'function_name');`
-
-It is also possible to set a priority on your registered events, 1-9 where 9 is the least important.
+## Registering an event:
 
 ```
-<?php
-# Register an event
-event::register('event_name', 'example::call_one', 9);
-event::register('event_name', 'example::call_two', 8);
+	function method_one (){
+		echo 'one ';
+	}
 
-# Event to be triggered
-class example
-{
-	static function call_one()
-    {
-        echo 'one ';
-    }
+	function method_two (){
+		echo 'two ';
+	}
 
-    static function call_two()
-    {
-        echo 'two ';
-    }
-}
+	event::on('event_chain', 'method_one', 2);
+	event::on('event_chain', 'method_two', 1);
+
+	event::trigger('event_chain');
+```	
+
+## Turning events off:
 ```
 
-**Triggering an event**
-The above example would be called as such `event::trigger('event_name');` and output **two one**.
+	event::off('event_chain');
 
-Read more on the triggers available [[Triggers]].
+	event::off('event_chain', 'method_two');
 
-## Callback
-These are more or less from the Fuel PHP documentation but show other examples.
-
-```
-// Define two even calbacks
-function callback_one()
-{
-    echo 'callback one ';
-}
-
-function callback_two()
-{
-    echo 'callback two <br />';
-}
-
-// Register the events to "event_one"
-event::register('event_one', 'callback_one');
-event::register('event_one', 'callback_two');
-
-// Unregister callback one
-event::unregister('event_one', 'callback_one');
-
-// Trigger the event
-event::trigger('event_one');
-// This will only echo "callback two"
-
-// Unregister all callbacks from "event_one";
-event::unregister('event_one');
-
-event::trigger('my_event');
-// Will output nothing.
+	event::off(null, 'method_one');
 ```
 
-## Trigger with Data
-```
-$data = 'boom';
+## Test if an event exists:
+	`var_dump(event::exists('event_chain'));`
 
-event::register('event_two', 'callback_one');
+** boolean true **
+	
+## Trigger an event:
 
-// Trigger the event
-event::trigger('event_two', $data);
-```
+	function method_name ( )
+	{
+		echo 'my method name';
+	}
 
-## Test if an event exists
-`var_dump(event::has_events('event_two'));`
+	event::on('event_name', 'method_name');
 
-## Trigger a method inside a class
-```
-class test_plugin{
-    static function call_me(){
-        echo 'maybe';
-    }
-}
-event::register('event_three', 'test_plugin::call_me');
+	event::trigger('event_name');
 
-event::trigger('event_three');
-```
+** my method name **
+
+## Trigger an event and pass data to it:
+
+	function method_data ( $text = '' )
+	{
+		echo ' 1  my method data is '.$text;
+	}
+	
+	function method_data_two ( $text = '' )
+	{
+		echo ' 2 my method data is '.$text;
+	}
+	
+	event::on('event_data', 'method_data', 1);
+	event::on('event_data', 'method_data_two', 2);
+	
+	
+	event::trigger('event_data', 'this');
+	
+** 1 my method data is this 2 my method data is this **
+	
+## Triggering a class and passing data to the method
+	
+	class my
+	{
+		static function method_name ( $text = '' )
+		{
+			echo 'my class method name is '.$text;
+		}
+	}
+	
+	event::on('event_class', 'my::method_name');
+	
+	event::trigger('event_class', 'Lary');
+	
+** my class method name is Lary **
+	
+## Event chaining
+
+	function method_sad ( $text = '' )
+	{
+		return str_replace('blah', "sad", $text);
+	}
+
+	function method_happy ( $text = '' )
+	{
+		return str_replace('sad', "happy", $text);
+	}
+
+	event::on('event_mood', 'method_sad', 1);
+	event::on('event_mood', 'method_happy', 2);
+
+	echo event::filter('event_mood', 'I am blah!');
+	
+** I am happy! **
