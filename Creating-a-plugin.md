@@ -56,7 +56,7 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 ## Test if an event exists:
 	`var_dump(event::exists('event_chain'));`
 
-** boolean true **
+**boolean true**
 	
 ## Trigger an event:
 ```
@@ -69,7 +69,7 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 
 	event::trigger('event_name');
 ```
-** my method name **
+**my method name**
 
 ## Trigger an event and pass data to it:
 
@@ -89,7 +89,7 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 	
 	event::trigger('event_data', 'this');
 ```	
-** 1 my method data is this 2 my method data is this **
+**1 my method data is this 2 my method data is this**
 	
 ## Triggering a class and passing data to the method
 ```	
@@ -106,7 +106,7 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 	event::trigger('event_class', 'Lary');
 ```
 	
-** my class method name is Lary **
+**my class method name is Lary**
 	
 ## Event chaining
 ```
@@ -125,4 +125,4 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 
 	echo event::filter('event_mood', 'I am blah!');
 ```	
-** I am happy! **	
+**I am happy!**	
