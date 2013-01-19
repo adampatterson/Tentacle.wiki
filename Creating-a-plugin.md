@@ -73,7 +73,8 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 
 ## Trigger an event and pass data to it:
 
-```	function method_data ( $text = '' )
+```	
+function method_data ( $text = '' )
 	{
 		echo ' 1  my method data is '.$text;
 	}
@@ -88,8 +89,10 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 	
 	
 	event::trigger('event_data', 'this');
-```	
+```
+
 **1 my method data is this 2 my method data is this**
+
 	
 ## Triggering a class and passing data to the method
 ```	
