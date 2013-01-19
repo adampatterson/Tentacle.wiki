@@ -1,5 +1,5 @@
 ## Introduction
-Tentacle has a really great event and trigger system based off the code by the guys at [Fuel](http://fuelphp.com/). Plugins can take full advantage of all core features in Tentacle.
+Tentacle has a really great event and trigger system, Plugins can take full advantage of all core features in Tentacle.
 
 ## Minimum required files
 Every plugin must have these two files to start, there must be a php file with the same name as the folder its in.
