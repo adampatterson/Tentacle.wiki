@@ -46,7 +46,6 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 
 ## Turning events off:
 ```
-
 	event::off('event_chain');
 
 	event::off('event_chain', 'method_two');
@@ -60,7 +59,7 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 ** boolean true **
 	
 ## Trigger an event:
-
+```
 	function method_name ( )
 	{
 		echo 'my method name';
@@ -69,12 +68,12 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 	event::on('event_name', 'method_name');
 
 	event::trigger('event_name');
-
+```
 ** my method name **
 
 ## Trigger an event and pass data to it:
 
-	function method_data ( $text = '' )
+```	function method_data ( $text = '' )
 	{
 		echo ' 1  my method data is '.$text;
 	}
@@ -89,11 +88,11 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 	
 	
 	event::trigger('event_data', 'this');
-	
+```	
 ** 1 my method data is this 2 my method data is this **
 	
 ## Triggering a class and passing data to the method
-	
+```	
 	class my
 	{
 		static function method_name ( $text = '' )
@@ -105,11 +104,12 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 	event::on('event_class', 'my::method_name');
 	
 	event::trigger('event_class', 'Lary');
+```
 	
 ** my class method name is Lary **
 	
 ## Event chaining
-
+```
 	function method_sad ( $text = '' )
 	{
 		return str_replace('blah', "sad", $text);
@@ -124,5 +124,5 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 	event::on('event_mood', 'method_happy', 2);
 
 	echo event::filter('event_mood', 'I am blah!');
-	
-** I am happy! **
+```	
+** I am happy! **	
