@@ -1,4 +1,4 @@
-**This list is a work in progress, Most of these triggers are not functianal.**
+**This list is a work in progress, Most of these events are not functianal.**
 
 <table width="100%">
   <tr>
