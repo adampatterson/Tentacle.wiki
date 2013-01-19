@@ -45,6 +45,7 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 ```	
 
 ## Turning events off:
+
 ```
 	event::off('event_chain');
 
@@ -109,6 +110,7 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 **my class method name is Lary**
 	
 ## Event chaining
+
 ```
 	function method_sad ( $text = '' )
 	{
