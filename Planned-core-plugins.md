@@ -22,3 +22,4 @@ This is a loose list of core plugins that I would like to create for tentacle.
 * JSON Feed
 * Support Desk
 * Email Marketing
+* About.me profile
