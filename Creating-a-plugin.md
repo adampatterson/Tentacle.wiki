@@ -30,18 +30,18 @@ A bare bones plugin will be comprised of two elements, The registration of an ev
 ## Registering an event:
 
 ```
-        function method_one (){
-		echo 'one ';
-	}
+function method_one (){
+    echo 'one ';
+}
 
-	function method_two (){
-		echo 'two ';
-	}
+function method_two (){
+    echo 'two ';
+}
 
-	event::on('event_chain', 'method_one', 2);
-	event::on('event_chain', 'method_two', 1);
+    event::on('event_chain', 'method_one', 2);
+    event::on('event_chain', 'method_two', 1);
 
-	event::trigger('event_chain');
+    event::trigger('event_chain');
 ```
 
 ## Turning events off:
