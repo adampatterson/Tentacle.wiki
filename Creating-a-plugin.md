@@ -38,24 +38,24 @@ function method_two (){
     echo 'two ';
 }
 
-    event::on('event_chain', 'method_one', 2);
-    event::on('event_chain', 'method_two', 1);
+    event::on('event_trigger', 'method_one', 2);
+    event::on('event_trigger', 'method_two', 1);
 
-    event::trigger('event_chain');
+    event::trigger('event_trigger');
 ```
 
 ## Turning events off:
 
 ```
-	event::off('event_chain');
+	event::off('event_trigger');
 
-	event::off('event_chain', 'method_two');
+	event::off('event_trigger', 'method_two');
 
 	event::off(null, 'method_one');
 ```
 
 ## Test if an event exists:
-	var_dump(event::exists('event_chain'));
+	var_dump(event::exists('event_trigger'));
 
 **boolean true**
 	
