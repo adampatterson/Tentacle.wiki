@@ -2,15 +2,22 @@
 Tentacle has a really great event and trigger system, Plugins can take full advantage of all core features in Tentacle.
 
 ## Minimum required files
-Every plugin must have these two files to start, there must be a php file with the same name as the folder its in.
+Every plugin must have a file the matches the folders name.
 
-* {plugin_name}/info.yaml
 * {plugin_name}/{plugin_name}.php
 
-The info.yaml file must contain valid YAML and should have the following meta data.
 
-## info.yaml
+## {plugin_name}.php
+The plugin file must contain valid YAML insed a DocBlock at the top of your PHP file, the following meta data should be used.
+
+This is the brains of the whole operation, Everything your plugin does will be controlled here.
+
+A bare bones plugin will be comprised of two elements, The registration of an event, and the actual event that is triggered.
+
+
 ```
+<?
+/**
 name: Plugin Name
 url: http://tentaclecms.com
 version: 1.0
@@ -18,14 +25,11 @@ description: Tentacles core Plugin
 author:
   name: Adam Patterson
   url: http://adampatterson.ca
+*/
 ```
 
-This information is displayed in the **admin/settings_plugin/** page
+This information will be displayed in the **admin/settings_plugin/** page.
 
-## {plugin_name}.php
-This is the brains of the whole operation, Everything your plugin does will be controlled here.
-
-A bare bones plugin will be comprised of two elements, The registration of an event, and the actual event that is triggered.
 
 ## Registering an event:
 
