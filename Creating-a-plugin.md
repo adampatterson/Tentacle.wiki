@@ -55,7 +55,7 @@ function method_two (){
 ```
 
 ## Test if an event exists:
-	`var_dump(event::exists('event_chain'));`
+	var_dump(event::exists('event_chain'));
 
 **boolean true**
 	
