@@ -37,6 +37,7 @@ h3. Login/Out
 
 h3. Theme
 * theme_header
+* theme_content
 * theme_footer
 * theme_options
 * theme_activation
