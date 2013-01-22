@@ -1,12 +1,12 @@
 This is a loose list of core plugins that I would like to create for tentacle.
 
-* Analytics
+* ~~Analytics~~
 * Social Sharing
 * Comments
 * Disqus
 * Akismet
 * Kudos
-* nDoc
+* ~~nDoc~~
 * Ipsum
 * Fulltext Search
 * Slideshow
