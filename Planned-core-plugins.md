@@ -1,7 +1,7 @@
 This is a loose list of core plugins that I would like to create for tentacle.
 
 * ~~Analytics~~
-* Social Sharing
+* ~~Social Sharing~~
 * Comments
 * Disqus
 * Akismet
@@ -14,7 +14,7 @@ This is a loose list of core plugins that I would like to create for tentacle.
 * Import Tumblr
 * Social Feed
 * Events
-* Wiki
+* GFW ( Github Flavoured Wiki )
 * E Commerce
 * Google Font's
 * Google maps
