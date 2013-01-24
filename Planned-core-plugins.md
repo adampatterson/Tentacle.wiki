@@ -23,3 +23,5 @@ This is a loose list of core plugins that I would like to create for tentacle.
 * Support Desk
 * Email Marketing
 * About.me profile
+* Short links from tcms.me
+* Custom login logo
