@@ -1,7 +1,13 @@
 ## Set a short code
 
 ```
-[short_code variable]
+[short_code string]
+```
+
+## Shortcode attributes
+
+```
+[short_code foo="bar" bar="bing"]
 ```
 
 ## Registering a shortcode:
@@ -20,6 +26,16 @@ do_shortcode( $content );
 ```
 function function_name ( $content ) 
 {
-   // Do something awesome with ( variable )
+   // Do something awesome with ( string )
 }
 ```
+
+## Shortcode functions with attributes
+```
+function function_name ( $content ) 
+{
+   // Do something awesome with array( 'foo' => 'bar', 'bar' => 'bing' )
+}
+```
+
+The shortcode library was atapted from [WordPress](http://codex.wordpress.org/Shortcode_API) and should function in exactly the same way.
