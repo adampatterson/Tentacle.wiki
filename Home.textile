@@ -47,6 +47,7 @@ h3. [[API's]]
 ** [[Admin Navigation]]
 ** [[Planned Core Plugins]]
 ** [[Event triggers and filters]]
+* [[Pagination]]
 * [[Core Framework]]
 
 h3. [[Template Structure]]
