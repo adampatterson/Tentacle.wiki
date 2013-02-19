@@ -1,14 +1,18 @@
 ## Overview
 
-The output is really simple and will default to first, last, with page numbers.
+The output is really simple and defaults to first, page numbers, last.
 
     paginate::pages();
 
-## Setting true will only display numbers.
+## Numbers only
+
+Setting `pages()` to `true` will only output page numbers.
 
     paginate::pages(true);
 
-## A few other goodies are also included:
+## Goodies
+
+A few other goodies included are some useful links, These output a basic link.
 
 ```
 paginate::next();
