@@ -36,6 +36,7 @@ h3. Login/Out
    <td valign="top">
 
 h3. Theme
+* theme_meta
 * theme_header
 * theme_content
 * theme_footer
