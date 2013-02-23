@@ -59,6 +59,7 @@ h3. Content
 * content_status
 * content_copy
 * content_revision
+* page_view
 
 h3. Notes
 * notes_add
