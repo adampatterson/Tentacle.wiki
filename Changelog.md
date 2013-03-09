@@ -1,7 +1,19 @@
 ## Beta
 
 ### Key bug fixes and changes
+####January 03, 2013
+
+####January 03, 2013
+
+####January 03, 2013
++ Closed #133
+
+####January 03, 2013
++ Moved XML helper into Common
++ Fix to scaffolding ( removed hard coded template path )
+
 ####January 02, 2013
++ Removed load_part() as it was covered in them::part()
 + Refactored Scaffolding
 + No longer uses a variable containing YAML
 + Template files are no longer required to be wrapped in an if() statement 
