@@ -1,5 +1,7 @@
 ## Beta
 
+_https://github.com/adampatterson/Tentacle/compare/cd86f083af7a1614299739570cb66c30bf411fad...beta-wip_
+
 ### Key bug fixes and changes
 ####January 22, 2013
 * Logger updates
