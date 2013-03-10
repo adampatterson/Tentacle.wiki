@@ -1,12 +1,34 @@
 ## Beta
 
 ### Key bug fixes and changes
-####January 03, 2013
+####January 22, 2013
+* Logger updates
+* Admin bar updates
+* Benchmark updates
+* Changed render_content to the_content
+* Fixed a content routing issue, Added get_quantity to post model.
 
-####January 03, 2013
+####January 21, 2013
+* Created get::yaml used in plugins and themes Added the DocBlock to plugins removing the need for info.yaml
+* Removed info.yaml and updated plugins with YAML in the DocBlock.
+* Added pickdate.js v2.0.1
+* Assets rework and cleanup
+* Deleted admin bar helper and moved the function under tentacle::admin_bar
 
-####January 03, 2013
-+ Closed #133
+####January 12, 2013
++ Closed [#136](https://github.com/adampatterson/Tentacle/issues/136) better plugin API.
+
+####January 11, 2013
++ Routes cleanup
++ Controller cleanup
++ Plugin cleanup
++ php fixes for 5.3
++ Closed asset queues [#11](https://github.com/adampatterson/Tentacle/issues/11)
+
+####January 10, 2013
++ Closed [#133](https://github.com/adampatterson/Tentacle/issues/133)
++ Closed [#135](https://github.com/adampatterson/Tentacle/issues/135)
++ Created url_map() Will output a variable that can be used in a case statement for matching a URI to the correct model.
 
 ####January 03, 2013
 + Moved XML helper into Common
