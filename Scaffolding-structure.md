@@ -14,13 +14,14 @@ The data from these extra inputs is saved under the **posts_meta** in the databa
 * posts_per_page
   * Per Page
 * type   
-  * checkbox
-  * file
-  * image
+  * text
+  * multiline
   * password
   * radio
   * reset
-  * text
+  * checkbox
+  * file
+  * image
 * name
 * checked
 * options
