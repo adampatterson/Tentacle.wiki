@@ -22,6 +22,7 @@ The data from these extra inputs is saved under the **posts_meta** in the databa
   * checkbox
   * file
   * image
+  * option
 * name
 * checked
 * options
