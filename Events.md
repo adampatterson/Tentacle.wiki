@@ -1,6 +1,6 @@
 ## Registering an event:
 
-```
+```php
 function method_one (){
     echo 'one ';
 }
