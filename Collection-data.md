@@ -35,15 +35,15 @@ twitter: text:Twitter handle:Without the @
 Custom data is set on the page template that you will be rendering it. 
 
 ```
-[unique_key]: [text,textareapassword,options(comma,separated)]:[Any helper text]
+[unique_key]: [text,textareapassword,options(comma,separated)]:[Title]:[Any helper text]
 ```
 
 Need some repitition?
 
 ```
 [unique_key]
-  [unique_key]: [text,textareapassword,options(comma,separated)]:[Any helper text]
-  [unique_key]: [text,textareapassword,options(comma,separated)]:[Any helper text]
+  [unique_key]: [text,textareapassword,options(comma,separated)]:[Title]:[Any helper text]
+  [unique_key]: [text,textareapassword,options(comma,separated)]:[Title]:[Any helper text]
 ```
 
 
