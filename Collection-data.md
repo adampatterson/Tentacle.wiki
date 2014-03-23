@@ -24,7 +24,19 @@ To display the data simply call the object node like so. `<?= $page_meta->name ?
 
 The above object was created from the following Scaffolding data YAML. As you can see you wont have to extend, register or modify any code. Scaffolding simply works.
 
+```
+/**
+name: text:Name:Enter a short description.
+country: options(Canada,United States, Mexico):Select a country
+twitter: text:Twitter handle:Without the @
+*/
+```
+
 Custom data is set on the page template that you will be rendering it. 
+
+```
+[unique_key]: [text,textareapassword,options(comma,separated)]:[Any helper text]
+```
 
 YAML
 ```
