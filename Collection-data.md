@@ -32,32 +32,13 @@ YAML
 display: admin
 paged: paged
 posts_per_page: 2
-name:
-  name: Name
-  input: input
-  type: text
-  notes: This is a note
-password:
-  name: Password
-  input: input
-  type: password
-  notes: This is another
-country:
-  name: Country
-  input: option
-  notes: Option notes.
-  options:
-    - Canada
-    - USA
-    - UK
-message:
-  name: Message
-  input: multiline
-  type: text
-  notes: Yes, more notes.
-button:
-  button_name: Button Name
-  type: button
-  input: input
+description: text:Description:Enter a short description.
+password: password:Password:Enter your password
+options: options(Canada,United States, Mexico):Select a country
+textarea: textarea:This is a text area
+repeater:
+  title: text:Repeater title block
+  details: text:Repeater detail block
+  password: password:Enter your password
 */
 ```
