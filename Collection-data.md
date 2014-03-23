@@ -1,4 +1,4 @@
-Further instructions on the scaffold data can be found here: [[Scaffolding Structure]]
+Further instructions on the scaffold data can be found here: [[Collection Structure]]
 
 Scaffolded data is saved independently from the regular post data, this is to help search-ability as this data is stored as a serialized array.
 
