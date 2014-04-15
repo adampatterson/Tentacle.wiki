@@ -1,8 +1,33 @@
 ## Beta
 
-_https://github.com/adampatterson/Tentacle/compare/cd86f083af7a1614299739570cb66c30bf411fad...beta-wip_
+_https://github.com/adampatterson/Tentacle/compare/6dd57bce14b48d8b25c6b89ec1b557aaea88b4f8...a96f01820392978acc5569c0d3a11fab8a7cbaf5_
 
 ### Key bug fixes and changes
+####Febuary 13, 2013
+* Blog link updates
+* Javascript updartes
+
+####Febuary 08, 2013
+* Fixed issue while deleting a user would cause issues,
+* Code cleanup
+
+####Febuary 07, 2013
+* Fixed date issues
+* Lessed some Nestable styles
+* Rout cleanup
+* Code cleanup
+
+####Febuary 03, 2013
+* Moved the caching lib
+* Fixed dragable page order
+
+####Febuary 02, 2013
+* Email process cleanup
+* Render function fixes
+
+####January 23, 2013
+* Fixed plugin_navigation
+
 ####January 22, 2013
 * Logger updates
 * Admin bar updates
