@@ -19,13 +19,13 @@ class analytics
     static function settings_nav() {
         $nav[] = array(
             'title'     => 'Analytics',
-            'rout'      => 'analytics_settings',
+            'route'      => 'analytics_settings',
             'uri'       => 'analytics/view'
         );
 
         $nav[] = array(
             'title'     => 'Analytics Two',
-            'rout'      => 'analytics_settings_two',
+            'route'      => 'analytics_settings_two',
             'uri'       => 'analytics/view'
         );
 
@@ -37,12 +37,11 @@ class analytics
 The array returned must have these three keys.
 
 * **title** The name to appear in the menu
-* **rout** The rout name `admin/settings_plugins/analytics_settings`
+* **route** The route name `admin/settings_plugins/analytics_settings`
 * **uri** This is the path relative to the plugin folder containing the view. 'analytics/view' in this case 
 
 Your plugin folder would look something like this.
 
 * /analytics
-* /analytics/info.yaml
 * /analytics/analytics.php
 * /analytics/view/analytics_settings.php
