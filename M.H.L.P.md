@@ -5,7 +5,11 @@ M.H.L.P stands for Model, Helper, Library, Partial.
 See the [[Coding Standards]] section for how to properly name your models.
 
 ## Model
-Your theme may require data from other services in your tempaltes, possibly even custom queries agains the database. Rather than handling this inline or modifying the core models you can load models in your themes.
+Your theme may require data from other services in your templates, possibly even custom queries agains the database. Rather than handling this inline or modifying the core models you can load models in your themes.
+
+* /theme/
+* /theme/model/
+* /theme/model/file.php
 
 A really good example of a template model might be API interactions like in the Serpent API.
 
