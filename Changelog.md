@@ -1,6 +1,6 @@
 ## Beta
 
-_https://github.com/adampatterson/Tentacle/compare/6dd57bce14b48d8b25c6b89ec1b557aaea88b4f8...a96f01820392978acc5569c0d3a11fab8a7cbaf5_
+_https://github.com/adampatterson/Tentacle/compare/be75118eaeeac8ac9a309bc520e4505915ec0529...f1844e39cec0cd1901aa94658e6ac6e33ea00485_
 
 ### Key bug fixes and changes
 ####Febuary 13, 2013
