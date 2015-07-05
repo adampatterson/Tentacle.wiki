@@ -23,6 +23,7 @@ The data from these extra inputs is saved under the **posts_meta** in the databa
   * file
   * image
   * option
+  * heading
 * name
 * checked
 * options
